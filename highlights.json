@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T18:14:11+00:00",
+ "updated": "2026-11-28T19:18:04+00:00",
  "items": {
   "401882802": {
    "title": "LEVANTE UD 1 - 1 ELCHE CF | RESUMEN LALIGA EA SPORTS",
@@ -371,6 +371,13 @@
    "published": "2026-11-28T17:34:15Z",
    "channel": "Bundesliga",
    "kick": "2026-11-28T14:30Z"
+  },
+  "401888368": {
+   "title": "Gaziantep FK - Amed SF Highlights/Özet | Trendyol Süper Lig - 2026/27",
+   "url": "https://www.youtube.com/watch?v=-7Pwur6Sd0c",
+   "published": "2026-11-28T18:15:21Z",
+   "channel": "beIN SPORTS Türkiye",
+   "kick": "2026-11-28T16:00Z"
   }
  },
  "matchday": {
@@ -394,10 +401,10 @@
   "Fenerbahce": "UCgqlho3-8a6FmDqQm7Q6gJw"
  },
  "pending": [
+  "Torino v Lazio",
   "FC Cologne v SV Elversberg",
   "Hamburg SV v Bayern Munich",
   "Mainz v 1. FC Union Berlin",
-  "Angers v Lens",
-  "Gaziantep FK v Amed SFK"
+  "Angers v Lens"
  ]
 }
