@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:19:00+00:00",
+ "updated": "2026-11-28T22:15:27+00:00",
  "items": {
   "401882802": {
    "title": "LEVANTE UD 1 - 1 ELCHE CF | RESUMEN LALIGA EA SPORTS",
@@ -413,6 +413,27 @@
    "published": "2026-11-28T19:23:28Z",
    "channel": "beIN SPORTS USA",
    "kick": "2026-11-28T16:15Z"
+  },
+  "401874977": {
+   "title": "Inter vs. Genoa: Extended Highlights | Serie A | CBS Sports Golazo",
+   "url": "https://www.youtube.com/watch?v=BJXR2xwhFqU",
+   "published": "2026-11-28T22:01:53Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-11-28T19:45Z"
+  },
+  "401882789": {
+   "title": "REAL MADRID 1 - 2 DEPORTIVO ALAVÉS | RESUMEN LALIGA EA SPORTS",
+   "url": "https://www.youtube.com/watch?v=QLSuj3IriN8",
+   "published": "2026-11-28T22:07:26Z",
+   "channel": "LALIGA EA SPORTS",
+   "kick": "2026-11-28T20:00Z"
+  },
+  "401876391": {
+   "title": "Le Havre vs Strasbourg | HIGHLIGHTS | Ligue 1 | 11/28/2026 | beIN SPORTS USA",
+   "url": "https://www.youtube.com/watch?v=RNjJQUEaP4E",
+   "published": "2026-11-28T22:02:39Z",
+   "channel": "beIN SPORTS USA",
+   "kick": "2026-11-28T19:45Z"
   }
  },
  "matchday": {
@@ -438,6 +459,9 @@
  "pending": [
   "FC Cologne v SV Elversberg",
   "Hamburg SV v Bayern Munich",
-  "Mainz v 1. FC Union Berlin"
+  "Mainz v 1. FC Union Berlin",
+  "Le Mans v Lille",
+  "Nice v Troyes",
+  "Paris Saint-Germain v Lorient"
  ]
 }
