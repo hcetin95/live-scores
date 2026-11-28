@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T16:29:34+00:00",
+ "updated": "2026-11-28T17:23:12+00:00",
  "items": {
   "401882802": {
    "title": "LEVANTE UD 1 - 1 ELCHE CF | RESUMEN LALIGA EA SPORTS",
@@ -336,6 +336,13 @@
    "published": "2026-11-28T15:16:16Z",
    "channel": "beIN SPORTS Türkiye",
    "kick": "2026-11-28T13:00Z"
+  },
+  "401875081": {
+   "title": "Frosinone vs. Parma: Extended Highlights | Serie A | CBS Sports Golazo",
+   "url": "https://www.youtube.com/watch?v=EtQFUiGYPeM",
+   "published": "2026-11-28T16:31:56Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-11-28T14:00Z"
   }
  },
  "matchday": {
@@ -359,7 +366,9 @@
   "Fenerbahce": "UCgqlho3-8a6FmDqQm7Q6gJw"
  },
  "pending": [
-  "Frosinone v Parma",
+  "Leeds United v Coventry City",
+  "Manchester United v Brentford",
+  "Málaga v Athletic Club",
   "FC Cologne v SV Elversberg",
   "Hamburg SV v Bayern Munich",
   "Mainz v 1. FC Union Berlin",
