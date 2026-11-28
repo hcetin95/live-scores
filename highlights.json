@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T17:23:12+00:00",
+ "updated": "2026-11-28T18:14:11+00:00",
  "items": {
   "401882802": {
    "title": "LEVANTE UD 1 - 1 ELCHE CF | RESUMEN LALIGA EA SPORTS",
@@ -343,6 +343,34 @@
    "published": "2026-11-28T16:31:56Z",
    "channel": "CBS Sports Golazo",
    "kick": "2026-11-28T14:00Z"
+  },
+  "401879227": {
+   "title": "Leeds United v. Coventry City | PREMIER LEAGUE HIGHLIGHTS | 11/28/2026",
+   "url": "https://www.youtube.com/watch?v=E88ApRcOOF0",
+   "published": "2026-11-28T17:31:13Z",
+   "channel": "NBC Sports",
+   "kick": "2026-11-28T15:00Z"
+  },
+  "401879226": {
+   "title": "Manchester United v. Brentford | PREMIER LEAGUE HIGHLIGHTS | 11/28/2026",
+   "url": "https://www.youtube.com/watch?v=ZUNIU9wILqw",
+   "published": "2026-11-28T17:36:06Z",
+   "channel": "NBC Sports",
+   "kick": "2026-11-28T15:00Z"
+  },
+  "401882790": {
+   "title": "MÁLAGA CF 3 - 4 ATHLETIC CLUB | RESUMEN LALIGA EA SPORTS",
+   "url": "https://www.youtube.com/watch?v=6lDY1Jrldt8",
+   "published": "2026-11-28T17:25:57Z",
+   "channel": "LALIGA EA SPORTS",
+   "kick": "2026-11-28T15:15Z"
+  },
+  "401884719": {
+   "title": "8 GOALS! Paderborn Go Crazy! | SC PADERBORN - SCHALKE 04 | Highlights | Matchday 11 – Bundesliga",
+   "url": "https://www.youtube.com/watch?v=GcSX5WUGQQU",
+   "published": "2026-11-28T17:34:15Z",
+   "channel": "Bundesliga",
+   "kick": "2026-11-28T14:30Z"
   }
  },
  "matchday": {
@@ -366,12 +394,10 @@
   "Fenerbahce": "UCgqlho3-8a6FmDqQm7Q6gJw"
  },
  "pending": [
-  "Leeds United v Coventry City",
-  "Manchester United v Brentford",
-  "Málaga v Athletic Club",
   "FC Cologne v SV Elversberg",
   "Hamburg SV v Bayern Munich",
   "Mainz v 1. FC Union Berlin",
-  "SC Paderborn 07 v Schalke 04"
+  "Angers v Lens",
+  "Gaziantep FK v Amed SFK"
  ]
 }
