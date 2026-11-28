@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:15:27+00:00",
+ "updated": "2026-11-28T23:14:30+00:00",
  "items": {
   "401882802": {
    "title": "LEVANTE UD 1 - 1 ELCHE CF | RESUMEN LALIGA EA SPORTS",
@@ -434,6 +434,13 @@
    "published": "2026-11-28T22:02:39Z",
    "channel": "beIN SPORTS USA",
    "kick": "2026-11-28T19:45Z"
+  },
+  "401876387": {
+   "title": "Paris Saint-Germain vs Lorient | EXTENDED HIGHLIGHTS Ligue 1 | 11/28/2026 | beIN SPORTS USA",
+   "url": "https://www.youtube.com/watch?v=Ld7UyiAztrA",
+   "published": "2026-11-28T22:23:03Z",
+   "channel": "beIN SPORTS USA",
+   "kick": "2026-11-28T19:45Z"
   }
  },
  "matchday": {
@@ -461,7 +468,6 @@
   "Hamburg SV v Bayern Munich",
   "Mainz v 1. FC Union Berlin",
   "Le Mans v Lille",
-  "Nice v Troyes",
-  "Paris Saint-Germain v Lorient"
+  "Nice v Troyes"
  ]
 }
