@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:22:43+00:00",
+ "updated": "2026-11-29T18:14:25+00:00",
  "items": {
   "401882802": {
    "title": "LEVANTE UD 1 - 1 ELCHE CF | RESUMEN LALIGA EA SPORTS",
@@ -539,6 +539,13 @@
    "published": "2026-11-29T16:57:24Z",
    "channel": "beIN SPORTS USA",
    "kick": "2026-11-29T14:00Z"
+  },
+  "401882794": {
+   "title": "Raphina HAT TRICK 🔥 | Deportivo vs. Barcelona | LALIGA Highlights | ESPN FC",
+   "url": "https://www.youtube.com/watch?v=3yKw3JaIRj0",
+   "published": "2026-11-29T17:29:31Z",
+   "channel": "ESPN FC",
+   "kick": "2026-11-29T15:15Z"
   }
  },
  "matchday": {
@@ -562,9 +569,9 @@
   "Fenerbahce": "UCgqlho3-8a6FmDqQm7Q6gJw"
  },
  "pending": [
-  "Deportivo v Barcelona",
   "FC Cologne v SV Elversberg",
   "Hamburg SV v Bayern Munich",
-  "Mainz v 1. FC Union Berlin"
+  "Mainz v 1. FC Union Berlin",
+  "Fenerbahce v Erzurum BB"
  ]
 }
