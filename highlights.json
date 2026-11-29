@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:28:26+00:00",
+ "updated": "2026-11-29T17:22:43+00:00",
  "items": {
   "401882802": {
    "title": "LEVANTE UD 1 - 1 ELCHE CF | RESUMEN LALIGA EA SPORTS",
@@ -497,6 +497,48 @@
    "published": "2026-11-29T16:21:52Z",
    "channel": "CBS Sports Golazo",
    "kick": "2026-11-29T14:00Z"
+  },
+  "401879231": {
+   "title": "Brighton v. Newcastle United | PREMIER LEAGUE HIGHLIGHTS | 11/29/2026",
+   "url": "https://www.youtube.com/watch?v=qXmjKxR1rSc",
+   "published": "2026-11-29T16:41:11Z",
+   "channel": "NBC Sports",
+   "kick": "2026-11-29T14:05Z"
+  },
+  "401879230": {
+   "title": "Crystal Palace v. Hull City | PREMIER LEAGUE HIGHLIGHTS | 11/29/2026",
+   "url": "https://www.youtube.com/watch?v=iaeBj8UzgmI",
+   "published": "2026-11-29T16:58:38Z",
+   "channel": "NBC Sports",
+   "kick": "2026-11-29T14:05Z"
+  },
+  "401879228": {
+   "title": "Fulham v. Bournemouth | PREMIER LEAGUE HIGHLIGHTS | 11/29/2026",
+   "url": "https://www.youtube.com/watch?v=_BMF69JRERs",
+   "published": "2026-11-29T17:14:46Z",
+   "channel": "NBC Sports",
+   "kick": "2026-11-29T14:05Z"
+  },
+  "401879224": {
+   "title": "Sunderland v. Tottenham Hotspur | PREMIER LEAGUE HIGHLIGHTS | 11/29/2026",
+   "url": "https://www.youtube.com/watch?v=ayoXCja0LWM",
+   "published": "2026-11-29T16:46:31Z",
+   "channel": "NBC Sports",
+   "kick": "2026-11-29T14:05Z"
+  },
+  "401884724": {
+   "title": "LAST-MINUTE EQUALIZER! | SC FREIBURG - RB LEIPZIG | Highlights | Matchday 11 – Bundesliga 2026/27",
+   "url": "https://www.youtube.com/watch?v=8nyJeEVu42g",
+   "published": "2026-11-29T16:39:32Z",
+   "channel": "Bundesliga",
+   "kick": "2026-11-29T14:30Z"
+  },
+  "401876393": {
+   "title": "Auxerre vs Marseille | HIGHLIGHTS Ligue 1 | 11/29/2026 | beIN SPORTS USA",
+   "url": "https://www.youtube.com/watch?v=JE5CcOvBO1U",
+   "published": "2026-11-29T16:57:24Z",
+   "channel": "beIN SPORTS USA",
+   "kick": "2026-11-29T14:00Z"
   }
  },
  "matchday": {
@@ -520,14 +562,9 @@
   "Fenerbahce": "UCgqlho3-8a6FmDqQm7Q6gJw"
  },
  "pending": [
-  "Brighton & Hove Albion v Newcastle United",
-  "Crystal Palace v Hull City",
-  "Fulham v AFC Bournemouth",
-  "Sunderland v Tottenham Hotspur",
-  "SC Freiburg v RB Leipzig",
+  "Deportivo v Barcelona",
   "FC Cologne v SV Elversberg",
   "Hamburg SV v Bayern Munich",
-  "Mainz v 1. FC Union Berlin",
-  "AJ Auxerre v Marseille"
+  "Mainz v 1. FC Union Berlin"
  ]
 }
