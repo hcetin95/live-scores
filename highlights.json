@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:14:25+00:00",
+ "updated": "2026-11-29T19:19:28+00:00",
  "items": {
   "401882802": {
    "title": "LEVANTE UD 1 - 1 ELCHE CF | RESUMEN LALIGA EA SPORTS",
@@ -546,6 +546,20 @@
    "published": "2026-11-29T17:29:31Z",
    "channel": "ESPN FC",
    "kick": "2026-11-29T15:15Z"
+  },
+  "401874769": {
+   "title": "Roma vs. Monza: Extended Highlights | Serie A | CBS Sports Golazo",
+   "url": "https://www.youtube.com/watch?v=m7VQjYM16DI",
+   "published": "2026-11-29T19:16:01Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-11-29T17:00Z"
+  },
+  "401884725": {
+   "title": "The Augsburg Express Is Unstoppable! | HOFFENHEIM - FC AUGSBURG | Highlights | MD 11 – Bundesliga",
+   "url": "https://www.youtube.com/watch?v=DX4tBHeCMFM",
+   "published": "2026-11-29T18:48:17Z",
+   "channel": "Bundesliga",
+   "kick": "2026-11-29T16:30Z"
   }
  },
  "matchday": {
@@ -569,9 +583,11 @@
   "Fenerbahce": "UCgqlho3-8a6FmDqQm7Q6gJw"
  },
  "pending": [
+  "Arsenal v Manchester City",
   "FC Cologne v SV Elversberg",
   "Hamburg SV v Bayern Munich",
   "Mainz v 1. FC Union Berlin",
+  "Toulouse v Stade Rennais",
   "Fenerbahce v Erzurum BB"
  ]
 }
