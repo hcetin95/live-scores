@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:59:26+00:00",
+ "updated": "2026-11-29T14:50:32+00:00",
  "items": {
   "401882802": {
    "title": "LEVANTE UD 1 - 1 ELCHE CF | RESUMEN LALIGA EA SPORTS",
@@ -462,6 +462,20 @@
    "published": "2026-11-29T13:49:00Z",
    "channel": "beIN SPORTS Türkiye",
    "kick": "2026-11-29T10:30Z"
+  },
+  "401875031": {
+   "title": "Udinese vs. Fiorentina: Extended Highlights | Serie A | CBS Sports Golazo",
+   "url": "https://www.youtube.com/watch?v=X9-XTiwGOXw",
+   "published": "2026-11-29T14:49:02Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-11-29T11:30Z"
+  },
+  "401879229": {
+   "title": "Everton v. Liverpool | PREMIER LEAGUE HIGHLIGHTS | 11/29/2026",
+   "url": "https://www.youtube.com/watch?v=0tNQcp_AkEQ",
+   "published": "2026-11-29T14:49:12Z",
+   "channel": "NBC Sports",
+   "kick": "2026-11-29T12:00Z"
   }
  },
  "matchday": {
@@ -485,10 +499,9 @@
   "Fenerbahce": "UCgqlho3-8a6FmDqQm7Q6gJw"
  },
  "pending": [
-  "Udinese v Fiorentina",
-  "Everton v Liverpool",
   "FC Cologne v SV Elversberg",
   "Hamburg SV v Bayern Munich",
-  "Mainz v 1. FC Union Berlin"
+  "Mainz v 1. FC Union Berlin",
+  "Eyupspor v Istanbul Basaksehir"
  ]
 }
