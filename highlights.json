@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T14:50:32+00:00",
+ "updated": "2026-11-29T15:40:22+00:00",
  "items": {
   "401882802": {
    "title": "LEVANTE UD 1 - 1 ELCHE CF | RESUMEN LALIGA EA SPORTS",
@@ -476,6 +476,20 @@
    "published": "2026-11-29T14:49:12Z",
    "channel": "NBC Sports",
    "kick": "2026-11-29T12:00Z"
+  },
+  "401882787": {
+   "title": "Valencia vs. Osasuna | LALIGA Highlights | ESPN FC",
+   "url": "https://www.youtube.com/watch?v=uV-pfWL_ZeU",
+   "published": "2026-11-29T15:15:27Z",
+   "channel": "ESPN FC",
+   "kick": "2026-11-29T13:00Z"
+  },
+  "401888242": {
+   "title": "Eyüpspor - Başakşehir - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+   "url": "https://www.youtube.com/watch?v=nNlajoFqY08",
+   "published": "2026-11-29T15:22:49Z",
+   "channel": "beIN SPORTS Türkiye",
+   "kick": "2026-11-29T13:00Z"
   }
  },
  "matchday": {
@@ -501,7 +515,6 @@
  "pending": [
   "FC Cologne v SV Elversberg",
   "Hamburg SV v Bayern Munich",
-  "Mainz v 1. FC Union Berlin",
-  "Eyupspor v Istanbul Basaksehir"
+  "Mainz v 1. FC Union Berlin"
  ]
 }
