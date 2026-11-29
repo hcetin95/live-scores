@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:19:28+00:00",
+ "updated": "2026-11-29T20:20:28+00:00",
  "items": {
   "401882802": {
    "title": "LEVANTE UD 1 - 1 ELCHE CF | RESUMEN LALIGA EA SPORTS",
@@ -560,6 +560,27 @@
    "published": "2026-11-29T18:48:17Z",
    "channel": "Bundesliga",
    "kick": "2026-11-29T16:30Z"
+  },
+  "401878753": {
+   "title": "Arsenal v. Manchester City | PREMIER LEAGUE HIGHLIGHTS | 11/29/2026",
+   "url": "https://www.youtube.com/watch?v=Qvuo_RJERZw",
+   "published": "2026-11-29T19:49:16Z",
+   "channel": "NBC Sports",
+   "kick": "2026-11-29T16:30Z"
+  },
+  "401882795": {
+   "title": "Celta Vigo vs. Villarreal | LALIGA Highlights | ESPN FC",
+   "url": "https://www.youtube.com/watch?v=B7tV98HAdNY",
+   "published": "2026-11-29T20:16:43Z",
+   "channel": "ESPN FC",
+   "kick": "2026-11-29T17:30Z"
+  },
+  "401876386": {
+   "title": "Toulouse vs Stade Rennes | HIGHLIGHTS Ligue 1 | 11/29/2026 | beIN SPORTS USA",
+   "url": "https://www.youtube.com/watch?v=BCXzlpnggZs",
+   "published": "2026-11-29T20:00:36Z",
+   "channel": "beIN SPORTS USA",
+   "kick": "2026-11-29T16:15Z"
   }
  },
  "matchday": {
@@ -583,11 +604,9 @@
   "Fenerbahce": "UCgqlho3-8a6FmDqQm7Q6gJw"
  },
  "pending": [
-  "Arsenal v Manchester City",
   "FC Cologne v SV Elversberg",
   "Hamburg SV v Bayern Munich",
   "Mainz v 1. FC Union Berlin",
-  "Toulouse v Stade Rennais",
   "Fenerbahce v Erzurum BB"
  ]
 }
