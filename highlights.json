@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:00:06+00:00",
+ "updated": "2026-11-29T01:07:33+00:00",
  "items": {
   "401882802": {
    "title": "LEVANTE UD 1 - 1 ELCHE CF | RESUMEN LALIGA EA SPORTS",
@@ -448,6 +448,13 @@
    "published": "2026-11-28T23:29:15Z",
    "channel": "beIN SPORTS USA",
    "kick": "2026-11-28T19:45Z"
+  },
+  "401876388": {
+   "title": "Nice vs Troyes | HIGHLIGHTS | 11/28/2026 | beIN SPORTS USA",
+   "url": "https://www.youtube.com/watch?v=_U1cu3QgO5w",
+   "published": "2026-11-29T01:01:12Z",
+   "channel": "beIN SPORTS USA",
+   "kick": "2026-11-28T19:45Z"
   }
  },
  "matchday": {
@@ -473,7 +480,6 @@
  "pending": [
   "FC Cologne v SV Elversberg",
   "Hamburg SV v Bayern Munich",
-  "Mainz v 1. FC Union Berlin",
-  "Nice v Troyes"
+  "Mainz v 1. FC Union Berlin"
  ]
 }
