@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:20:28+00:00",
+ "updated": "2026-11-29T23:16:06+00:00",
  "items": {
   "401882802": {
    "title": "LEVANTE UD 1 - 1 ELCHE CF | RESUMEN LALIGA EA SPORTS",
@@ -609,6 +609,13 @@
    "published": "2026-11-29T22:00:43Z",
    "channel": "beIN SPORTS USA",
    "kick": "2026-11-29T19:45Z"
+  },
+  "401884723": {
+   "title": "Comeback In Stoppage Time! | MAINZ 05 - UNION BERLIN | Highlights | Matchday 11 – Bundesliga 2026/27",
+   "url": "https://www.youtube.com/watch?v=gOwCDEkdALo",
+   "published": "2026-11-29T23:00:24Z",
+   "channel": "Bundesliga",
+   "kick": "2026-11-28T14:30Z"
   }
  },
  "matchday": {
@@ -634,7 +641,6 @@
  "pending": [
   "FC Cologne v SV Elversberg",
   "Hamburg SV v Bayern Munich",
-  "Mainz v 1. FC Union Berlin",
   "Fenerbahce v Erzurum BB"
  ]
 }
