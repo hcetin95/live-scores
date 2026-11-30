@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:37:23+00:00",
+ "updated": "2026-11-30T20:27:18+00:00",
  "items": {
   "401882802": {
    "title": "LEVANTE UD 1 - 1 ELCHE CF | RESUMEN LALIGA EA SPORTS",
@@ -623,6 +623,20 @@
    "published": "2026-11-30T18:18:38Z",
    "channel": "beIN SPORTS Türkiye",
    "kick": "2026-11-30T16:00Z"
+  },
+  "401875095": {
+   "title": "Lecce vs. Atalanta: Extended Highlights | Serie A | CBS Sports Golazo",
+   "url": "https://www.youtube.com/watch?v=SbjYTCrU3PU",
+   "published": "2026-11-30T19:51:40Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-11-30T17:30Z"
+  },
+  "401888237": {
+   "title": "Beşiktaş - Galatasaray - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+   "url": "https://www.youtube.com/watch?v=IXBeWPAqBGk",
+   "published": "2026-11-30T20:18:13Z",
+   "channel": "beIN SPORTS Türkiye",
+   "kick": "2026-11-30T18:00Z"
   }
  },
  "matchday": {
@@ -646,7 +660,6 @@
   "Fenerbahce": "UCgqlho3-8a6FmDqQm7Q6gJw"
  },
  "pending": [
-  "Lecce v Atalanta",
   "FC Cologne v SV Elversberg",
   "Hamburg SV v Bayern Munich",
   "Fenerbahce v Erzurum BB"
