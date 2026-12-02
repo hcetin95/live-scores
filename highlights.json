@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:43:27+00:00",
+ "updated": "2026-12-02T00:22:08+00:00",
  "items": {
   "401882802": {
    "title": "LEVANTE UD 1 - 1 ELCHE CF | RESUMEN LALIGA EA SPORTS",
@@ -651,6 +651,13 @@
    "published": "2026-11-30T22:09:02Z",
    "channel": "ESPN FC",
    "kick": "2026-11-30T20:00Z"
+  },
+  "401879221": {
+   "title": "Coventry City v. Ipswich Town | PREMIER LEAGUE HIGHLIGHTS | 12/1/2026",
+   "url": "https://www.youtube.com/watch?v=G797XqcXVoU",
+   "published": "2026-12-01T22:56:39Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-01T20:00Z"
   }
  },
  "matchday": {
@@ -676,9 +683,6 @@
   "ChampionsLeague": null
  },
  "pending": [
-  "Coventry City v Ipswich Town",
-  "FC Cologne v SV Elversberg",
-  "Hamburg SV v Bayern Munich",
   "Fenerbahce v Erzurum BB"
  ]
 }
