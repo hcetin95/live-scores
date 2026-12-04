@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:35:10+00:00",
+ "updated": "2026-12-04T22:39:56+00:00",
  "items": {
   "401915378": {
    "title": "Sabah vs. Barcelona: Extended Highlights | UCL League Phase MD 5 | CBS Sports Golazo",
@@ -532,6 +532,34 @@
    "published": "2026-12-04T19:16:43Z",
    "channel": "beIN SPORTS Türkiye",
    "kick": "2026-12-04T17:00Z"
+  },
+  "401874984": {
+   "title": "Bologna vs. Roma: Extended Highlights | Serie A | CBS Sports Golazo",
+   "url": "https://www.youtube.com/watch?v=I-I_KmOn37g",
+   "published": "2026-12-04T22:10:54Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-12-04T19:45Z"
+  },
+  "401882786": {
+   "title": "LATE GAME DRAMA 👀 Alaves vs. Espanyol | LALIGA Highlights | ESPN FC",
+   "url": "https://www.youtube.com/watch?v=0LvHfK5PV3U",
+   "published": "2026-12-04T22:27:05Z",
+   "channel": "ESPN FC",
+   "kick": "2026-12-04T20:00Z"
+  },
+  "401884718": {
+   "title": "Goalie Saves The Day! | FC BAYERN - SC PADERBORN | Highlights | Matchday 12 – Bundesliga 2026/27",
+   "url": "https://www.youtube.com/watch?v=rW5-5y7SI6w",
+   "published": "2026-12-04T21:42:35Z",
+   "channel": "Bundesliga",
+   "kick": "2026-12-04T19:30Z"
+  },
+  "401876378": {
+   "title": "Toulouse vs Paris Saint-Germain | EXTENDED HIGHLIGHTS | Ligue 1 | 12/04/2026 | beIN SPORTS USA",
+   "url": "https://www.youtube.com/watch?v=WvTL2sKo1U4",
+   "published": "2026-12-04T22:25:04Z",
+   "channel": "beIN SPORTS USA",
+   "kick": "2026-12-04T19:45Z"
   }
  },
  "matchday": {
@@ -556,7 +584,5 @@
   "UEFA": "UCyGa1YEx9ST66rYrJTGIKOw",
   "ChampionsLeague": null
  },
- "pending": [
-  "Bayern Munich v SC Paderborn 07"
- ]
+ "pending": []
 }
