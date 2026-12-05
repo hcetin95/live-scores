@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:30:49+00:00",
+ "updated": "2026-12-05T19:39:49+00:00",
  "items": {
   "401915291": {
    "title": "Atlético Madrid vs. Viking: Extended Highlights | UCL League Phase MD 5 | CBS Sports Golazo",
@@ -623,6 +623,27 @@
    "published": "2026-12-05T18:27:53Z",
    "channel": "beIN SPORTS Türkiye",
    "kick": "2026-12-05T16:00Z"
+  },
+  "401875023": {
+   "title": "Frosinone vs. Inter: Extended Highlights | Serie A | CBS Sports Golazo",
+   "url": "https://www.youtube.com/watch?v=gn-AqOxvVSE",
+   "published": "2026-12-05T19:20:50Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-12-05T17:00Z"
+  },
+  "401879210": {
+   "title": "Manchester United v. Coventry City | PREMIER LEAGUE HIGHLIGHTS | 12/5/2026",
+   "url": "https://www.youtube.com/watch?v=PCasKTagIQc",
+   "published": "2026-12-05T19:16:32Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-05T16:35Z"
+  },
+  "401882777": {
+   "title": "VILLARREAL CF 3 - 1 REAL SOCIEDAD | RESUMEN LALIGA EA SPORTS",
+   "url": "https://www.youtube.com/watch?v=WeOwVQOG8Os",
+   "published": "2026-12-05T19:38:36Z",
+   "channel": "LALIGA EA SPORTS",
+   "kick": "2026-12-05T17:30Z"
   }
  },
  "matchday": {
@@ -648,10 +669,12 @@
   "ChampionsLeague": null
  },
  "pending": [
+  "Nottingham Forest v Brighton & Hove Albion",
   "1. FC Union Berlin v Hamburg SV",
   "FC Augsburg v FC Cologne",
   "RB Leipzig v Mainz",
   "SC Freiburg v TSG Hoffenheim",
+  "Eintracht Frankfurt v Werder Bremen",
   "Lille v AJ Auxerre"
  ]
 }
