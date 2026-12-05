@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:57:06+00:00",
+ "updated": "2026-12-05T15:45:35+00:00",
  "items": {
   "401915378": {
    "title": "Sabah vs. Barcelona: Extended Highlights | UCL League Phase MD 5 | CBS Sports Golazo",
@@ -567,6 +567,27 @@
    "published": "2026-12-05T13:38:58Z",
    "channel": "beIN SPORTS Türkiye",
    "kick": "2026-12-05T10:30Z"
+  },
+  "401879213": {
+   "title": "Chelsea v. Liverpool | PREMIER LEAGUE HIGHLIGHTS | 12/5/2026",
+   "url": "https://www.youtube.com/watch?v=uaApj-2ubIs",
+   "published": "2026-12-05T15:40:41Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-05T12:30Z"
+  },
+  "401882780": {
+   "title": "Racing Santander vs. Deportivo | LALIGA Highlights | ESPN FC",
+   "url": "https://www.youtube.com/watch?v=oqK6QhX7IfQ",
+   "published": "2026-12-05T15:16:03Z",
+   "channel": "ESPN FC",
+   "kick": "2026-12-05T13:00Z"
+  },
+  "401888365": {
+   "title": "Amed SF - Alanyaspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+   "url": "https://www.youtube.com/watch?v=EElUVvEds9k",
+   "published": "2026-12-05T15:16:23Z",
+   "channel": "beIN SPORTS Türkiye",
+   "kick": "2026-12-05T13:00Z"
   }
  },
  "matchday": {
@@ -591,9 +612,5 @@
   "UEFA": "UCyGa1YEx9ST66rYrJTGIKOw",
   "ChampionsLeague": null
  },
- "pending": [
-  "Chelsea v Liverpool",
-  "Racing Santander v Deportivo",
-  "Amed SFK v Alanyaspor"
- ]
+ "pending": []
 }
