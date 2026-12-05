@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:54:37+00:00",
+ "updated": "2026-12-05T14:02:17+00:00",
  "items": {
   "401915378": {
    "title": "Sabah vs. Barcelona: Extended Highlights | UCL League Phase MD 5 | CBS Sports Golazo",
@@ -560,6 +560,13 @@
    "published": "2026-12-04T22:25:04Z",
    "channel": "beIN SPORTS USA",
    "kick": "2026-12-04T19:45Z"
+  },
+  "401888232": {
+   "title": "Konyaspor - Gaziantep FK - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+   "url": "https://www.youtube.com/watch?v=C-exYOdT6uQ",
+   "published": "2026-12-05T13:38:58Z",
+   "channel": "beIN SPORTS Türkiye",
+   "kick": "2026-12-05T10:30Z"
   }
  },
  "matchday": {
@@ -584,7 +591,5 @@
   "UEFA": "UCyGa1YEx9ST66rYrJTGIKOw",
   "ChampionsLeague": null
  },
- "pending": [
-  "Konyaspor v Gaziantep FK"
- ]
+ "pending": []
 }
