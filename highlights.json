@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:31:43+00:00",
+ "updated": "2026-12-05T22:19:36+00:00",
  "items": {
   "401888241": {
    "title": "Alanyaspor - Konyaspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
@@ -616,6 +616,20 @@
    "published": "2026-12-05T19:46:28Z",
    "channel": "beIN SPORTS USA",
    "kick": "2026-12-05T16:15Z"
+  },
+  "401874788": {
+   "title": "Napoli vs. Lecce: Extended Highlights | Serie A | CBS Sports Golazo",
+   "url": "https://www.youtube.com/watch?v=G5cQyyrcHY4",
+   "published": "2026-12-05T21:54:08Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-12-05T19:45Z"
+  },
+  "401882783": {
+   "title": "Barcelona vs. Celta Vigo | LALIGA Highlights | ESPN FC",
+   "url": "https://www.youtube.com/watch?v=B0lhJFEixTw",
+   "published": "2026-12-05T22:18:42Z",
+   "channel": "ESPN FC",
+   "kick": "2026-12-05T20:00Z"
   }
  },
  "matchday": {
@@ -641,9 +655,14 @@
   "ChampionsLeague": null
  },
  "pending": [
+  "Brentford v Manchester City",
   "1. FC Union Berlin v Hamburg SV",
   "FC Augsburg v FC Cologne",
   "RB Leipzig v Mainz",
-  "SC Freiburg v TSG Hoffenheim"
+  "SC Freiburg v TSG Hoffenheim",
+  "AS Monaco v Angers",
+  "Lens v Le Havre AC",
+  "Paris FC v Le Mans",
+  "Strasbourg v Lorient"
  ]
 }
