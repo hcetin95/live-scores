@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:45:15+00:00",
+ "updated": "2026-12-05T17:43:49+00:00",
  "items": {
   "401915378": {
    "title": "Sabah vs. Barcelona: Extended Highlights | UCL League Phase MD 5 | CBS Sports Golazo",
@@ -595,6 +595,34 @@
    "published": "2026-12-05T16:24:54Z",
    "channel": "CBS Sports Golazo",
    "kick": "2026-12-05T14:00Z"
+  },
+  "401879216": {
+   "title": "Bournemouth v. Hull City | PREMIER LEAGUE HIGHLIGHTS | 12/5/2026",
+   "url": "https://www.youtube.com/watch?v=kVCFatRseBQ",
+   "published": "2026-12-05T17:41:42Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-05T15:00Z"
+  },
+  "401879211": {
+   "title": "Leeds United v. Ipswich Town | PREMIER LEAGUE HIGHLIGHTS | 12/5/2026",
+   "url": "https://www.youtube.com/watch?v=oSRgmT-S3zM",
+   "published": "2026-12-05T17:40:57Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-05T15:00Z"
+  },
+  "401882779": {
+   "title": "RAYO VALLECANO 2 - 1 LEVANTE UD | RESUMEN LALIGA EA SPORTS",
+   "url": "https://www.youtube.com/watch?v=nVIz5gIplm0",
+   "published": "2026-12-05T17:22:00Z",
+   "channel": "LALIGA EA SPORTS",
+   "kick": "2026-12-05T15:15Z"
+  },
+  "401884716": {
+   "title": "HAT-TRICK Drama By SCHICK! | BAYER LEVERKUSEN -  M'GLADBACH | Highlights | MD 12 – Bundesliga",
+   "url": "https://www.youtube.com/watch?v=rWlWhgSneTs",
+   "published": "2026-12-05T16:44:55Z",
+   "channel": "Bundesliga",
+   "kick": "2026-12-05T14:30Z"
   }
  },
  "matchday": {
@@ -620,8 +648,8 @@
   "ChampionsLeague": null
  },
  "pending": [
+  "Aston Villa v Crystal Palace",
   "1. FC Union Berlin v Hamburg SV",
-  "Bayer Leverkusen v Borussia Mönchengladbach",
   "FC Augsburg v FC Cologne",
   "RB Leipzig v Mainz",
   "SC Freiburg v TSG Hoffenheim"
