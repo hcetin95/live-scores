@@ -1,55 +1,6 @@
 {
- "updated": "2026-12-05T19:39:49+00:00",
+ "updated": "2026-12-05T20:31:43+00:00",
  "items": {
-  "401915291": {
-   "title": "Atlético Madrid vs. Viking: Extended Highlights | UCL League Phase MD 5 | CBS Sports Golazo",
-   "url": "https://www.youtube.com/watch?v=fKHaVNAFF3Q",
-   "published": "2026-11-25T22:23:01Z",
-   "channel": "CBS Sports Golazo",
-   "kick": "2026-11-25T20:00Z"
-  },
-  "401915292": {
-   "title": "Club Brugge vs. Liverpool: Extended Highlights | UCL League Phase MD 5 | CBS Sports Golazo",
-   "url": "https://www.youtube.com/watch?v=dPKUyRLmsE8",
-   "published": "2026-11-25T22:14:18Z",
-   "channel": "CBS Sports Golazo",
-   "kick": "2026-11-25T20:00Z"
-  },
-  "401915376": {
-   "title": "Inter vs. Stuttgart: Extended Highlights | UCL League Phase MD 5 | CBS Sports Golazo",
-   "url": "https://www.youtube.com/watch?v=xGf_6QHCV6c",
-   "published": "2026-11-25T22:11:33Z",
-   "channel": "CBS Sports Golazo",
-   "kick": "2026-11-25T20:00Z"
-  },
-  "401915377": {
-   "title": "Lille vs. Bayern Munich: Extended Highlights | UCL League Phase MD 5 | CBS Sports Golazo",
-   "url": "https://www.youtube.com/watch?v=OG4sayZy7B0",
-   "published": "2026-11-25T22:22:59Z",
-   "channel": "CBS Sports Golazo",
-   "kick": "2026-11-25T20:00Z"
-  },
-  "401915374": {
-   "title": "PSG vs. Roma: Extended Highlights | UCL League Phase MD 5 | CBS Sports Golazo",
-   "url": "https://www.youtube.com/watch?v=drhloSGnTXg",
-   "published": "2026-11-25T22:23:47Z",
-   "channel": "CBS Sports Golazo",
-   "kick": "2026-11-25T20:00Z"
-  },
-  "401915373": {
-   "title": "Sporting CP vs. Man. United: Extended Highlights | UCL League Phase MD 5 | CBS Sports Golazo",
-   "url": "https://www.youtube.com/watch?v=rD373w7hmUk",
-   "published": "2026-11-25T22:26:13Z",
-   "channel": "CBS Sports Golazo",
-   "kick": "2026-11-25T20:00Z"
-  },
-  "401915375": {
-   "title": "Shakhtar Donetsk vs. Fenerbahçe: Extended Highlights | UCL League Phase MD 5 | CBS Sports Golazo",
-   "url": "https://www.youtube.com/watch?v=1gCOaaU1Ao4",
-   "published": "2026-11-25T23:19:05Z",
-   "channel": "CBS Sports Golazo",
-   "kick": "2026-11-25T20:00Z"
-  },
   "401888241": {
    "title": "Alanyaspor - Konyaspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
    "url": "https://www.youtube.com/watch?v=ItOMfYu5uFs",
@@ -644,6 +595,27 @@
    "published": "2026-12-05T19:38:36Z",
    "channel": "LALIGA EA SPORTS",
    "kick": "2026-12-05T17:30Z"
+  },
+  "401878747": {
+   "title": "Nottingham Forest v. Brighton | PREMIER LEAGUE HIGHLIGHTS | 12/5/2026",
+   "url": "https://www.youtube.com/watch?v=ENbzkPOXIpg",
+   "published": "2026-12-05T20:05:50Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-05T17:30Z"
+  },
+  "401884714": {
+   "title": "Comeback! Another WIN! | EINTRACHT FRANKFURT - WERDER BREMEN | Highlights | Matchday 12 – Bundesliga",
+   "url": "https://www.youtube.com/watch?v=YZradnSYexs",
+   "published": "2026-12-05T19:49:37Z",
+   "channel": "Bundesliga",
+   "kick": "2026-12-05T17:30Z"
+  },
+  "401876384": {
+   "title": "Lille vs Auxerre | HIGHLIGHTS | Ligue 1 | 12/05/2026 | beIN SPORTS USA",
+   "url": "https://www.youtube.com/watch?v=dsOAHMUAMik",
+   "published": "2026-12-05T19:46:28Z",
+   "channel": "beIN SPORTS USA",
+   "kick": "2026-12-05T16:15Z"
   }
  },
  "matchday": {
@@ -669,12 +641,9 @@
   "ChampionsLeague": null
  },
  "pending": [
-  "Nottingham Forest v Brighton & Hove Albion",
   "1. FC Union Berlin v Hamburg SV",
   "FC Augsburg v FC Cologne",
   "RB Leipzig v Mainz",
-  "SC Freiburg v TSG Hoffenheim",
-  "Eintracht Frankfurt v Werder Bremen",
-  "Lille v AJ Auxerre"
+  "SC Freiburg v TSG Hoffenheim"
  ]
 }
