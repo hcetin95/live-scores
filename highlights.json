@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T18:15:08+00:00",
+ "updated": "2026-12-06T19:19:57+00:00",
  "items": {
   "401888241": {
    "title": "Alanyaspor - Konyaspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
@@ -735,6 +735,41 @@
    "published": "2026-12-06T18:09:16Z",
    "channel": "beIN SPORTS USA",
    "kick": "2026-12-06T14:00Z"
+  },
+  "401875006": {
+   "title": "Juventus vs. Udinese: Extended Highlights | Serie A | CBS Sports Golazo",
+   "url": "https://www.youtube.com/watch?v=C8Os6sOAEkc",
+   "published": "2026-12-06T19:15:55Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-12-06T17:00Z"
+  },
+  "401879209": {
+   "title": "Tottenham Hotspur v. Arsenal | PREMIER LEAGUE HIGHLIGHTS | 12/6/2026",
+   "url": "https://www.youtube.com/watch?v=PTyeUoG4fNA",
+   "published": "2026-12-06T19:00:24Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-06T16:30Z"
+  },
+  "401884710": {
+   "title": "Absolute MADNESS! | SV ELVERSBERG - VFB STUTTGART | Highlights | Matchday 12 – Bundesliga 2026/27",
+   "url": "https://www.youtube.com/watch?v=6uzznwsFAYw",
+   "published": "2026-12-06T18:32:14Z",
+   "channel": "Bundesliga",
+   "kick": "2026-12-06T16:30Z"
+  },
+  "401876380": {
+   "title": "Rennes vs Brest | HIGHLIGHTS Ligue 1 | 12/06/2026 | beIN SPORTS USA",
+   "url": "https://www.youtube.com/watch?v=V1gW9galvTE",
+   "published": "2026-12-06T19:16:22Z",
+   "channel": "beIN SPORTS USA",
+   "kick": "2026-12-06T16:15Z"
+  },
+  "401888366": {
+   "title": "Trabzonspor - Çorum FK - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+   "url": "https://www.youtube.com/watch?v=C0N1om-V5pI",
+   "published": "2026-12-06T18:17:35Z",
+   "channel": "beIN SPORTS Türkiye",
+   "kick": "2026-12-06T16:00Z"
   }
  },
  "matchday": {
@@ -764,7 +799,6 @@
   "FC Augsburg v FC Cologne",
   "RB Leipzig v Mainz",
   "SC Freiburg v TSG Hoffenheim",
-  "Erzurum BB v Kocaelispor",
-  "Trabzonspor v Çorum FK"
+  "Erzurum BB v Kocaelispor"
  ]
 }
