@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:49:42+00:00",
+ "updated": "2026-12-06T14:44:40+00:00",
  "items": {
   "401888241": {
    "title": "Alanyaspor - Konyaspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
@@ -665,6 +665,13 @@
    "published": "2026-12-05T22:25:43Z",
    "channel": "beIN SPORTS USA",
    "kick": "2026-12-05T19:45Z"
+  },
+  "401875017": {
+   "title": "Genoa vs. Torino: Extended Highlights | Serie A | CBS Sports Golazo",
+   "url": "https://www.youtube.com/watch?v=2pEBgPGnnPI",
+   "published": "2026-12-06T14:31:29Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-12-06T11:30Z"
   }
  },
  "matchday": {
@@ -690,7 +697,6 @@
   "ChampionsLeague": null
  },
  "pending": [
-  "Genoa v Torino",
   "1. FC Union Berlin v Hamburg SV",
   "FC Augsburg v FC Cologne",
   "RB Leipzig v Mainz",
