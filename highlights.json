@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:31:13+00:00",
+ "updated": "2026-12-06T16:29:18+00:00",
  "items": {
   "401888241": {
    "title": "Alanyaspor - Konyaspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
@@ -679,6 +679,20 @@
    "published": "2026-12-06T15:04:35Z",
    "channel": "LALIGA EA SPORTS",
    "kick": "2026-12-06T13:00Z"
+  },
+  "401888230": {
+   "title": "Beşiktaş - Samsunspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+   "url": "https://www.youtube.com/watch?v=njXjJp68iqY",
+   "published": "2026-12-06T15:36:22Z",
+   "channel": "beIN SPORTS Türkiye",
+   "kick": "2026-12-06T13:00Z"
+  },
+  "401888233": {
+   "title": "Gençlerbirliği - Eyüpspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+   "url": "https://www.youtube.com/watch?v=jYkWEB5J5to",
+   "published": "2026-12-06T15:51:59Z",
+   "channel": "beIN SPORTS Türkiye",
+   "kick": "2026-12-06T13:00Z"
   }
  },
  "matchday": {
@@ -704,12 +718,15 @@
   "ChampionsLeague": null
  },
  "pending": [
+  "Lazio v Atalanta",
+  "Everton v Fulham",
+  "Newcastle United v Sunderland",
+  "Schalke 04 v Borussia Dortmund",
   "1. FC Union Berlin v Hamburg SV",
   "FC Augsburg v FC Cologne",
   "RB Leipzig v Mainz",
   "SC Freiburg v TSG Hoffenheim",
-  "Erzurum BB v Kocaelispor",
-  "Besiktas v Samsunspor",
-  "Genclerbirligi v Eyupspor"
+  "Troyes v Lyon",
+  "Erzurum BB v Kocaelispor"
  ]
 }
