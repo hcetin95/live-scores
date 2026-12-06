@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:18:56+00:00",
+ "updated": "2026-12-06T23:14:29+00:00",
  "items": {
   "401888241": {
    "title": "Alanyaspor - Konyaspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
@@ -791,6 +791,27 @@
    "published": "2026-12-06T22:15:07Z",
    "channel": "LALIGA EA SPORTS",
    "kick": "2026-12-06T20:00Z"
+  },
+  "401884717": {
+   "title": "Mainz Comeback After BACKHEEL Brilliance! | RB LEIPZIG - MAINZ 05 | Highlights | MD 12 – Bundesliga",
+   "url": "https://www.youtube.com/watch?v=fKyVEVvDZFw",
+   "published": "2026-12-06T23:00:34Z",
+   "channel": "Bundesliga",
+   "kick": "2026-12-05T14:30Z"
+  },
+  "401884715": {
+   "title": "DAGHIM Scores Historic Goal! | SC FREIBURG - HOFFENHEIM | Highlights | Matchday 12 – Bundesliga",
+   "url": "https://www.youtube.com/watch?v=uUB0whtzjoE",
+   "published": "2026-12-06T23:00:12Z",
+   "channel": "Bundesliga",
+   "kick": "2026-12-05T14:30Z"
+  },
+  "401876383": {
+   "title": "Marseille vs Nice | HIGHLIGHTS Ligue 1 | 12/06/2026 | beIN SPORTS USA",
+   "url": "https://www.youtube.com/watch?v=ag7YjF0Job8",
+   "published": "2026-12-06T22:22:42Z",
+   "channel": "beIN SPORTS USA",
+   "kick": "2026-12-06T19:45Z"
   }
  },
  "matchday": {
@@ -818,9 +839,6 @@
  "pending": [
   "1. FC Union Berlin v Hamburg SV",
   "FC Augsburg v FC Cologne",
-  "RB Leipzig v Mainz",
-  "SC Freiburg v TSG Hoffenheim",
-  "Marseille v Nice",
   "Erzurum BB v Kocaelispor"
  ]
 }
