@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T16:29:18+00:00",
+ "updated": "2026-12-06T17:22:41+00:00",
  "items": {
   "401888241": {
    "title": "Alanyaspor - Konyaspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
@@ -693,6 +693,27 @@
    "published": "2026-12-06T15:51:59Z",
    "channel": "beIN SPORTS Türkiye",
    "kick": "2026-12-06T13:00Z"
+  },
+  "401879212": {
+   "title": "Everton v. Fulham | PREMIER LEAGUE HIGHLIGHTS | 12/6/2026",
+   "url": "https://www.youtube.com/watch?v=sUNVLunH610",
+   "published": "2026-12-06T16:39:22Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-06T14:00Z"
+  },
+  "401878748": {
+   "title": "Newcastle United v. Sunderland | PREMIER LEAGUE HIGHLIGHTS | 12/6/2026",
+   "url": "https://www.youtube.com/watch?v=oHsPOo91bmw",
+   "published": "2026-12-06T16:35:31Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-06T14:00Z"
+  },
+  "401884711": {
+   "title": "Guirassy Decides REVIERDERBY-MADNESS! | SCHALKE 04 - BORUSSIA DORTMUND | Highlights | Bundesliga",
+   "url": "https://www.youtube.com/watch?v=_jrb7N98y_M",
+   "published": "2026-12-06T16:37:44Z",
+   "channel": "Bundesliga",
+   "kick": "2026-12-06T14:30Z"
   }
  },
  "matchday": {
@@ -719,9 +740,7 @@
  },
  "pending": [
   "Lazio v Atalanta",
-  "Everton v Fulham",
-  "Newcastle United v Sunderland",
-  "Schalke 04 v Borussia Dortmund",
+  "Athletic Club v Real Madrid",
   "1. FC Union Berlin v Hamburg SV",
   "FC Augsburg v FC Cologne",
   "RB Leipzig v Mainz",
