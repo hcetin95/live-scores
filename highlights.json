@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T14:44:40+00:00",
+ "updated": "2026-12-06T15:31:13+00:00",
  "items": {
   "401888241": {
    "title": "Alanyaspor - Konyaspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
@@ -672,6 +672,13 @@
    "published": "2026-12-06T14:31:29Z",
    "channel": "CBS Sports Golazo",
    "kick": "2026-12-06T11:30Z"
+  },
+  "401882781": {
+   "title": "CA OSASUNA 2 - 0 ELCHE CF | RESUMEN LALIGA EA SPORTS",
+   "url": "https://www.youtube.com/watch?v=tcI4UI7dmR8",
+   "published": "2026-12-06T15:04:35Z",
+   "channel": "LALIGA EA SPORTS",
+   "kick": "2026-12-06T13:00Z"
   }
  },
  "matchday": {
@@ -701,6 +708,8 @@
   "FC Augsburg v FC Cologne",
   "RB Leipzig v Mainz",
   "SC Freiburg v TSG Hoffenheim",
-  "Erzurum BB v Kocaelispor"
+  "Erzurum BB v Kocaelispor",
+  "Besiktas v Samsunspor",
+  "Genclerbirligi v Eyupspor"
  ]
 }
