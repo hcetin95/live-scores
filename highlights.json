@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:22:41+00:00",
+ "updated": "2026-12-06T18:15:08+00:00",
  "items": {
   "401888241": {
    "title": "Alanyaspor - Konyaspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
@@ -714,6 +714,27 @@
    "published": "2026-12-06T16:37:44Z",
    "channel": "Bundesliga",
    "kick": "2026-12-06T14:30Z"
+  },
+  "401875029": {
+   "title": "Lazio vs. Atalanta: Extended Highlights | Serie A | CBS Sports Golazo",
+   "url": "https://www.youtube.com/watch?v=fJVOrmPDEQo",
+   "published": "2026-12-06T17:28:35Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-12-06T14:00Z"
+  },
+  "401882785": {
+   "title": "RED CARD 🟥 Athletic Club vs. Real Madrid | LALIGA Highlights | ESPN FC",
+   "url": "https://www.youtube.com/watch?v=p13pgBjxSxs",
+   "published": "2026-12-06T17:27:19Z",
+   "channel": "ESPN FC",
+   "kick": "2026-12-06T15:15Z"
+  },
+  "401876377": {
+   "title": "Troyes vs Lyon | HIGHLIGHTS Ligue 1 | 12/06/2026 | beIN SPORTS USA",
+   "url": "https://www.youtube.com/watch?v=b42oPGiEr_o",
+   "published": "2026-12-06T18:09:16Z",
+   "channel": "beIN SPORTS USA",
+   "kick": "2026-12-06T14:00Z"
   }
  },
  "matchday": {
@@ -739,13 +760,11 @@
   "ChampionsLeague": null
  },
  "pending": [
-  "Lazio v Atalanta",
-  "Athletic Club v Real Madrid",
   "1. FC Union Berlin v Hamburg SV",
   "FC Augsburg v FC Cologne",
   "RB Leipzig v Mainz",
   "SC Freiburg v TSG Hoffenheim",
-  "Troyes v Lyon",
-  "Erzurum BB v Kocaelispor"
+  "Erzurum BB v Kocaelispor",
+  "Trabzonspor v Çorum FK"
  ]
 }
