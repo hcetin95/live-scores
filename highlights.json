@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:19:57+00:00",
+ "updated": "2026-12-06T22:18:56+00:00",
  "items": {
   "401888241": {
    "title": "Alanyaspor - Konyaspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
@@ -777,6 +777,20 @@
    "published": "2026-12-06T19:39:32Z",
    "channel": "LALIGA EA SPORTS",
    "kick": "2026-12-06T17:30Z"
+  },
+  "401874995": {
+   "title": "Milan vs. Parma: Extended Highlights | Serie A | CBS Sports Golazo",
+   "url": "https://www.youtube.com/watch?v=3cwEJqIWreg",
+   "published": "2026-12-06T22:04:42Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-12-06T19:45Z"
+  },
+  "401882784": {
+   "title": "ATLÉTICO DE MADRID 5 - 6 REAL BETIS | RESUMEN LALIGA EA SPORTS",
+   "url": "https://www.youtube.com/watch?v=z1Uoo9P8qxE",
+   "published": "2026-12-06T22:15:07Z",
+   "channel": "LALIGA EA SPORTS",
+   "kick": "2026-12-06T20:00Z"
   }
  },
  "matchday": {
@@ -806,6 +820,7 @@
   "FC Augsburg v FC Cologne",
   "RB Leipzig v Mainz",
   "SC Freiburg v TSG Hoffenheim",
+  "Marseille v Nice",
   "Erzurum BB v Kocaelispor"
  ]
 }
