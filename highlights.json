@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-07T17:17:41+00:00",
+ "updated": "2026-12-07T19:59:08+00:00",
  "items": {
-  "401884720": {
-   "title": "Füllkrug Does It AGAIN! | WERDER BREMEN - BORUSSIA M'GLADBACH | Highlights | MD 11 – Bundesliga",
-   "url": "https://www.youtube.com/watch?v=hPq2fZNXbuc",
-   "published": "2026-11-27T21:43:57Z",
-   "channel": "Bundesliga",
-   "kick": "2026-11-27T19:30Z"
-  },
-  "401875004": {
-   "title": "Venezia vs. Bologna: Extended Highlights | Serie A | CBS Sports Golazo",
-   "url": "https://www.youtube.com/watch?v=_ExjIxjDz_k",
-   "published": "2026-11-27T22:13:46Z",
-   "channel": "CBS Sports Golazo",
-   "kick": "2026-11-27T19:45Z"
-  },
   "401879225": {
    "title": "Nottingham Forest v. Chelsea | PREMIER LEAGUE HIGHLIGHTS | 11/27/2026",
    "url": "https://www.youtube.com/watch?v=SqIUZDGAvXM",
@@ -28,13 +14,6 @@
    "published": "2026-11-27T22:12:25Z",
    "channel": "ESPN FC",
    "kick": "2026-11-27T20:00Z"
-  },
-  "401876392": {
-   "title": "Stade Brest vs Paris FC | HIGHLIGHTS | Ligue 1 | 11/27/2026 | beIN SPORTS USA",
-   "url": "https://www.youtube.com/watch?v=eUyKCn7IjZU",
-   "published": "2026-11-27T22:13:32Z",
-   "channel": "beIN SPORTS USA",
-   "kick": "2026-11-27T19:45Z"
   },
   "401882796": {
    "title": "REAL BETIS 0 - 1 RAYO VALLECANO | RESUMEN LALIGA EA SPORTS",
@@ -798,6 +777,20 @@
    "published": "2026-12-06T22:22:42Z",
    "channel": "beIN SPORTS USA",
    "kick": "2026-12-06T19:45Z"
+  },
+  "401875011": {
+   "title": "Venezia vs. Sassuolo: Extended Highlights | Serie A | CBS Sports Golazo",
+   "url": "https://www.youtube.com/watch?v=UZWBxgVY7A4",
+   "published": "2026-12-07T19:50:41Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-12-07T17:30Z"
+  },
+  "401888235": {
+   "title": "Kasımpaşa - Göztepe - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+   "url": "https://www.youtube.com/watch?v=nNI6V7pZblY",
+   "published": "2026-12-07T19:28:44Z",
+   "channel": "beIN SPORTS Türkiye",
+   "kick": "2026-12-07T17:00Z"
   }
  },
  "matchday": {
