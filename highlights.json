@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-09T14:34:19+00:00",
+ "updated": "2026-12-09T16:21:26+00:00",
  "items": {
-  "401882794": {
-   "title": "Raphina HAT TRICK 🔥 | Deportivo vs. Barcelona | LALIGA Highlights | ESPN FC",
-   "url": "https://www.youtube.com/watch?v=3yKw3JaIRj0",
-   "published": "2026-11-29T17:29:31Z",
-   "channel": "ESPN FC",
-   "kick": "2026-11-29T15:15Z"
-  },
   "401874769": {
    "title": "Roma vs. Monza: Extended Highlights | Serie A | CBS Sports Golazo",
    "url": "https://www.youtube.com/watch?v=m7VQjYM16DI",
@@ -35,13 +28,6 @@
    "published": "2026-11-29T20:16:43Z",
    "channel": "ESPN FC",
    "kick": "2026-11-29T17:30Z"
-  },
-  "401876386": {
-   "title": "Toulouse vs Stade Rennes | HIGHLIGHTS Ligue 1 | 11/29/2026 | beIN SPORTS USA",
-   "url": "https://www.youtube.com/watch?v=BCXzlpnggZs",
-   "published": "2026-11-29T20:00:36Z",
-   "channel": "beIN SPORTS USA",
-   "kick": "2026-11-29T16:15Z"
   },
   "401884727": {
    "title": "Game Turned Upside Down! | BORUSSIA DORTMUND - BAYER 04 LEVERKUSEN | Highlights | MD 11 – Bundesliga",
@@ -655,6 +641,7 @@
   "ChampionsLeague": null
  },
  "pending": [
+  "Rayo Vallecano v Athletic Club",
   "Erzurum BB v Kocaelispor"
  ]
 }
