@@ -1,27 +1,6 @@
 {
- "updated": "2026-12-09T18:58:42+00:00",
+ "updated": "2026-12-09T20:19:07+00:00",
  "items": {
-  "401874994": {
-   "title": "Como vs. Juventus: Extended Highlights | Serie A | CBS Sports Golazo",
-   "url": "https://www.youtube.com/watch?v=4l7JHAZGEMY",
-   "published": "2026-11-29T21:56:03Z",
-   "channel": "CBS Sports Golazo",
-   "kick": "2026-11-29T19:45Z"
-  },
-  "401882788": {
-   "title": "REAL SOCIEDAD 2 - 4 SEVILLA FC | RESUMEN LALIGA EA SPORTS",
-   "url": "https://www.youtube.com/watch?v=rr2jU3wKMsA",
-   "published": "2026-11-29T22:13:07Z",
-   "channel": "LALIGA EA SPORTS",
-   "kick": "2026-11-29T20:00Z"
-  },
-  "401876389": {
-   "title": "Lyon vs AS Monaco | HIGHLIGHTS Ligue 1 | 11/29/2026 | beIN SPORTS USA",
-   "url": "https://www.youtube.com/watch?v=jO49ygaBpMI",
-   "published": "2026-11-29T22:00:43Z",
-   "channel": "beIN SPORTS USA",
-   "kick": "2026-11-29T19:45Z"
-  },
   "401888239": {
    "title": "Göztepe - Trabzonspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
    "url": "https://www.youtube.com/watch?v=sK6wKmGCRLE",
@@ -581,6 +560,13 @@
    "published": "2026-12-08T22:24:05Z",
    "channel": "CBS Sports Golazo",
    "kick": "2026-12-08T20:00Z"
+  },
+  "401915282": {
+   "title": "Slovan Bratislava vs. Shakhtar Donetsk: Extended Highlights | UCL League Phase MD 6 | CBS Sports",
+   "url": "https://www.youtube.com/watch?v=CiioEkyUEvU",
+   "published": "2026-12-09T19:54:44Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-12-09T17:45Z"
   }
  },
  "matchday": {
@@ -606,7 +592,7 @@
   "ChampionsLeague": null
  },
  "pending": [
-  "Rayo Vallecano v Athletic Club",
+  "Real Betis v Como",
   "Erzurum BB v Kocaelispor"
  ]
 }
