@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:33:56+00:00",
+ "updated": "2026-12-09T00:44:12+00:00",
  "items": {
   "401888367": {
    "title": "Çorum FK - Kocaelispor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
@@ -718,11 +718,11 @@
  },
  "matchday": {
   "CL": {
-   "title": "ALL GOALS in MD5 of the UEFA Champions League",
-   "url": "https://www.youtube.com/watch?v=jsk-U5KXo4c",
-   "published": "2026-11-26T00:00:16Z",
+   "title": "ALL GOALS in MD6 of the UEFA Champions League: December 8, 2026",
+   "url": "https://www.youtube.com/watch?v=Ae8x86fzAlc",
+   "published": "2026-12-09T00:15:08Z",
    "channel": "CBS Sports Golazo",
-   "round": 5
+   "round": 6
   }
  },
  "channels": {
@@ -739,8 +739,6 @@
   "ChampionsLeague": null
  },
  "pending": [
-  "1. FC Union Berlin v Hamburg SV",
-  "FC Augsburg v FC Cologne",
   "Erzurum BB v Kocaelispor"
  ]
 }
