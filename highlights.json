@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:39:11+00:00",
+ "updated": "2026-12-09T22:48:56+00:00",
  "items": {
   "401888239": {
    "title": "Göztepe - Trabzonspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
@@ -574,6 +574,55 @@
    "published": "2026-12-09T20:37:58Z",
    "channel": "CBS Sports Golazo",
    "kick": "2026-12-09T17:45Z"
+  },
+  "401915367": {
+   "title": "Arsenal vs. Real Madrid: Extended Highlights | UCL League Phase MD 6 | CBS Sports",
+   "url": "https://www.youtube.com/watch?v=Gf1AXEbhacc",
+   "published": "2026-12-09T22:17:51Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-12-09T20:00Z"
+  },
+  "401915368": {
+   "title": "Dortmund vs. Inter: Extended Highlights | UCL League Phase MD 6 | CBS Sports Golazo",
+   "url": "https://www.youtube.com/watch?v=l4JkXMj9YjQ",
+   "published": "2026-12-09T22:18:06Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-12-09T20:00Z"
+  },
+  "401915370": {
+   "title": "Lens vs. Bodø/Glimt: Extended Highlights | UCL League Phase MD 6 | CBS Sports",
+   "url": "https://www.youtube.com/watch?v=LBWRKQdmVr8",
+   "published": "2026-12-09T22:15:12Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-12-09T20:00Z"
+  },
+  "401915369": {
+   "title": "Liverpool vs. Porto: Extended Highlights | UCL League Phase MD 6 | CBS Sports Golazo",
+   "url": "https://www.youtube.com/watch?v=raauoWTuzy8",
+   "published": "2026-12-09T22:20:22Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-12-09T20:00Z"
+  },
+  "401915366": {
+   "title": "PSV vs. Atletico Madrid: Extended Highlights | UCL League Phase MD 6 | CBS Sports",
+   "url": "https://www.youtube.com/watch?v=DlXD-8qI-Hw",
+   "published": "2026-12-09T22:15:28Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-12-09T20:00Z"
+  },
+  "401915365": {
+   "title": "Stuttgart vs. Lille: Extended Highlights | UCL League Phase MD 6 | CBS Sports",
+   "url": "https://www.youtube.com/watch?v=kjbagsEFg2w",
+   "published": "2026-12-09T22:20:34Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-12-09T20:00Z"
+  },
+  "401882849": {
+   "title": "RAYO VALLECANO 0 - 5 ATHLETIC CLUB | RESUMEN LALIGA EA SPORTS",
+   "url": "https://www.youtube.com/watch?v=Nr88QY81XCA",
+   "published": "2026-12-09T22:18:07Z",
+   "channel": "LALIGA EA SPORTS",
+   "kick": "2026-12-09T19:00Z"
   }
  },
  "matchday": {
@@ -599,7 +648,7 @@
   "ChampionsLeague": null
  },
  "pending": [
-  "Rayo Vallecano v Athletic Club",
+  "LASK Linz v Fenerbahce",
   "Erzurum BB v Kocaelispor"
  ]
 }
