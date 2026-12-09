@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T20:19:07+00:00",
+ "updated": "2026-12-09T21:39:11+00:00",
  "items": {
   "401888239": {
    "title": "Göztepe - Trabzonspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
@@ -567,6 +567,13 @@
    "published": "2026-12-09T19:54:44Z",
    "channel": "CBS Sports Golazo",
    "kick": "2026-12-09T17:45Z"
+  },
+  "401915283": {
+   "title": "Real Betis vs. Como: Extended Highlights | UCL League Phase MD 6 | CBS Sports",
+   "url": "https://www.youtube.com/watch?v=OPlag2bZqCU",
+   "published": "2026-12-09T20:37:58Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-12-09T17:45Z"
   }
  },
  "matchday": {
@@ -592,7 +599,7 @@
   "ChampionsLeague": null
  },
  "pending": [
-  "Real Betis v Como",
+  "Rayo Vallecano v Athletic Club",
   "Erzurum BB v Kocaelispor"
  ]
 }
