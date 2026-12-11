@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:06:10+00:00",
+ "updated": "2026-12-11T22:19:51+00:00",
  "items": {
   "401882698": {
    "title": "VINI JR. RETURNS 🚨 Real Sociedad vs. Real Madrid | LALIGA Highlights | ESPN FC",
@@ -588,6 +588,27 @@
    "published": "2026-12-11T19:42:37Z",
    "channel": "beIN SPORTS Türkiye",
    "kick": "2026-12-11T17:00Z"
+  },
+  "401874775": {
+   "title": "Udinese vs. Frosinone: Extended Highlights | Serie A | CBS Sports Golazo",
+   "url": "https://www.youtube.com/watch?v=79DgT2hnfZs",
+   "published": "2026-12-11T22:03:16Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-12-11T19:45Z"
+  },
+  "401882773": {
+   "title": "Elche vs. Sevilla | LALIGA Highlights | ESPN FC",
+   "url": "https://www.youtube.com/watch?v=xPxoLdCXOE8",
+   "published": "2026-12-11T22:08:07Z",
+   "channel": "ESPN FC",
+   "kick": "2026-12-11T20:00Z"
+  },
+  "401876375": {
+   "title": "Auxerre vs Toulouse | HIGHLIGHTS | Ligue 1 | 12/11/2026 | beIN SPORTS USA",
+   "url": "https://www.youtube.com/watch?v=epzuxXjuND4",
+   "published": "2026-12-11T21:57:12Z",
+   "channel": "beIN SPORTS USA",
+   "kick": "2026-12-11T19:45Z"
   }
  },
  "matchday": {
@@ -613,6 +634,7 @@
   "ChampionsLeague": null
  },
  "pending": [
-  "LASK Linz v Fenerbahce"
+  "LASK Linz v Fenerbahce",
+  "Hamburg SV v Schalke 04"
  ]
 }
