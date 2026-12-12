@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:04:52+00:00",
+ "updated": "2026-12-12T16:46:51+00:00",
  "items": {
   "401882698": {
    "title": "VINI JR. RETURNS 🚨 Real Sociedad vs. Real Madrid | LALIGA Highlights | ESPN FC",
@@ -623,6 +623,20 @@
    "published": "2026-12-12T15:20:27Z",
    "channel": "beIN SPORTS Türkiye",
    "kick": "2026-12-12T13:00Z"
+  },
+  "401874820": {
+   "title": "Cagliari vs. Venezia: Extended Highlights | Serie A | CBS Sports Golazo",
+   "url": "https://www.youtube.com/watch?v=6Ia1Q7FUkwE",
+   "published": "2026-12-12T16:22:39Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-12-12T14:00Z"
+  },
+  "401884709": {
+   "title": "INSANE First Halftime! | BORUSSIA DORTMUND - FC AUGSBURG | Highlights | Matchday 13 – Bundesliga",
+   "url": "https://www.youtube.com/watch?v=IO8AQt8GMF0",
+   "published": "2026-12-12T16:38:13Z",
+   "channel": "Bundesliga",
+   "kick": "2026-12-12T14:30Z"
   }
  },
  "matchday": {
@@ -649,6 +663,9 @@
  },
  "pending": [
   "LASK Linz v Fenerbahce",
+  "FC Cologne v RB Leipzig",
+  "SC Paderborn 07 v SV Elversberg",
+  "VfB Stuttgart v 1. FC Union Berlin",
   "Hamburg SV v Schalke 04",
   "Erzurum BB v Kasimpasa"
  ]
