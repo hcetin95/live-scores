@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-12T17:58:10+00:00",
+ "updated": "2026-12-12T19:07:11+00:00",
  "items": {
-  "401882698": {
-   "title": "VINI JR. RETURNS 🚨 Real Sociedad vs. Real Madrid | LALIGA Highlights | ESPN FC",
-   "url": "https://www.youtube.com/watch?v=EWWhyCE_KFk",
-   "published": "2026-12-02T20:03:12Z",
-   "channel": "ESPN FC",
-   "kick": "2026-12-02T18:00Z"
-  },
   "401879222": {
    "title": "Chelsea v. Crystal Palace | PREMIER LEAGUE HIGHLIGHTS | 12/2/2026",
    "url": "https://www.youtube.com/watch?v=fQycuCajSuE",
@@ -658,6 +651,27 @@
    "published": "2026-12-12T17:27:31Z",
    "channel": "ESPN FC",
    "kick": "2026-12-12T15:15Z"
+  },
+  "401878744": {
+   "title": "Ipswich Town v. Newcastle United | PREMIER LEAGUE HIGHLIGHTS | 12/12/2026",
+   "url": "https://www.youtube.com/watch?v=qdI2DvIPwns",
+   "published": "2026-12-12T18:26:38Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-12T15:00Z"
+  },
+  "401876370": {
+   "title": "Paris Saint-Germain vs Paris FC | EXTENDED HIGHLIGHTS | Ligue 1 | 12/12/2026 | beIN SPORTS USA",
+   "url": "https://www.youtube.com/watch?v=4PriN7AocXk",
+   "published": "2026-12-12T18:44:54Z",
+   "channel": "beIN SPORTS USA",
+   "kick": "2026-12-12T16:15Z"
+  },
+  "401888227": {
+   "title": "Eyüpspor - Galatasaray - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+   "url": "https://www.youtube.com/watch?v=J7KT6jqYAMA",
+   "published": "2026-12-12T18:29:09Z",
+   "channel": "beIN SPORTS Türkiye",
+   "kick": "2026-12-12T16:00Z"
   }
  },
  "matchday": {
@@ -684,12 +698,11 @@
  },
  "pending": [
   "LASK Linz v Fenerbahce",
-  "Ipswich Town v Newcastle United",
+  "Lecce v Sassuolo",
   "FC Cologne v RB Leipzig",
   "SC Paderborn 07 v SV Elversberg",
   "VfB Stuttgart v 1. FC Union Berlin",
   "Hamburg SV v Schalke 04",
-  "Erzurum BB v Kasimpasa",
-  "Eyupspor v Galatasaray"
+  "Erzurum BB v Kasimpasa"
  ]
 }
