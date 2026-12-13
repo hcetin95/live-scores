@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:12:28+00:00",
+ "updated": "2026-12-13T19:31:55+00:00",
  "items": {
   "401878749": {
    "title": "Tottenham Hotspur v. Fulham | PREMIER LEAGUE HIGHLIGHTS | 12/3/2026",
@@ -763,6 +763,41 @@
    "published": "2026-12-13T17:35:38Z",
    "channel": "beIN SPORTS USA",
    "kick": "2026-12-13T14:00Z"
+  },
+  "401874761": {
+   "title": "Parma vs. Fiorentina: Extended Highlights | Serie A | CBS Sports Golazo",
+   "url": "https://www.youtube.com/watch?v=4J3QsPLw3fE",
+   "published": "2026-12-13T19:20:34Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-12-13T17:00Z"
+  },
+  "401879208": {
+   "title": "Coventry City v. Aston Villa | PREMIER LEAGUE HIGHLIGHTS | 12/13/2026",
+   "url": "https://www.youtube.com/watch?v=jmelJRRdlII",
+   "published": "2026-12-13T19:10:06Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-13T16:30Z"
+  },
+  "401884707": {
+   "title": "HLOZEK Strikes Twice To Stun Bayern! | HOFFENHEIM - FC BAYERN | Highlights | MD 13 – Bundesliga",
+   "url": "https://www.youtube.com/watch?v=LoYdn68O2Vc",
+   "published": "2026-12-13T18:36:12Z",
+   "channel": "Bundesliga",
+   "kick": "2026-12-13T16:30Z"
+  },
+  "401876369": {
+   "title": "Rennes vs Monaco | HIGHLIGHTS  Ligue 1 | 12/13/2026 | beIN SPORTS USA",
+   "url": "https://www.youtube.com/watch?v=MMv5MwAqK80",
+   "published": "2026-12-13T19:05:40Z",
+   "channel": "beIN SPORTS USA",
+   "kick": "2026-12-13T16:15Z"
+  },
+  "401888223": {
+   "title": "Fenerbahçe - Trabzonspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+   "url": "https://www.youtube.com/watch?v=qEF9ifm4JXk",
+   "published": "2026-12-13T18:27:59Z",
+   "channel": "beIN SPORTS Türkiye",
+   "kick": "2026-12-13T16:00Z"
   }
  },
  "matchday": {
@@ -788,11 +823,11 @@
   "ChampionsLeague": null
  },
  "pending": [
+  "Real Sociedad v Getafe",
   "FC Cologne v RB Leipzig",
   "SC Paderborn 07 v SV Elversberg",
   "VfB Stuttgart v 1. FC Union Berlin",
   "Hamburg SV v Schalke 04",
-  "Fenerbahce v Trabzonspor",
   "Erzurum BB v Kasimpasa"
  ]
 }
