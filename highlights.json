@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T22:49:12+00:00",
+ "updated": "2026-12-13T23:55:11+00:00",
  "items": {
   "401888231": {
    "title": "Galatasaray - Çaykur Rizespor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
@@ -833,6 +833,13 @@
    "published": "2026-12-13T22:08:25Z",
    "channel": "beIN SPORTS USA",
    "kick": "2026-12-13T19:45Z"
+  },
+  "401884701": {
+   "title": "Newcomers' Showdown Settled! | SC PADERBORN - SV ELVERSBERG | Highlights | Matchday 13 – Bundesliga",
+   "url": "https://www.youtube.com/watch?v=nbFpyigAoxY",
+   "published": "2026-12-13T23:00:34Z",
+   "channel": "Bundesliga",
+   "kick": "2026-12-12T14:30Z"
   }
  },
  "matchday": {
@@ -859,7 +866,6 @@
  },
  "pending": [
   "FC Cologne v RB Leipzig",
-  "SC Paderborn 07 v SV Elversberg",
   "VfB Stuttgart v 1. FC Union Berlin",
   "Hamburg SV v Schalke 04",
   "Erzurum BB v Kasimpasa"
