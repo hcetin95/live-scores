@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:59:15+00:00",
+ "updated": "2026-12-13T17:08:58+00:00",
  "items": {
   "401878749": {
    "title": "Tottenham Hotspur v. Fulham | PREMIER LEAGUE HIGHLIGHTS | 12/3/2026",
@@ -714,6 +714,34 @@
    "published": "2026-12-13T15:28:27Z",
    "channel": "beIN SPORTS Türkiye",
    "kick": "2026-12-13T13:00Z"
+  },
+  "401874766": {
+   "title": "Inter vs. Torino: Extended Highlights | Serie A | CBS Sports Golazo",
+   "url": "https://www.youtube.com/watch?v=RNF4hcMGwJo",
+   "published": "2026-12-13T16:32:56Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-12-13T14:00Z"
+  },
+  "401878746": {
+   "title": "Arsenal v. Bournemouth | PREMIER LEAGUE HIGHLIGHTS | 12/13/2026",
+   "url": "https://www.youtube.com/watch?v=vO_fIG1B838",
+   "published": "2026-12-13T16:34:19Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-13T14:00Z"
+  },
+  "401878745": {
+   "title": "Brighton v. Everton | PREMIER LEAGUE HIGHLIGHTS | 12/13/2026",
+   "url": "https://www.youtube.com/watch?v=yYFR86uUlUg",
+   "published": "2026-12-13T16:38:24Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-13T14:00Z"
+  },
+  "401884706": {
+   "title": "Matanović Turns It Around! | MAINZ 05 - SC FREIBURG | Highlights | Matchday 13 – Bundesliga 2026/27",
+   "url": "https://www.youtube.com/watch?v=k_jj6c9QYFY",
+   "published": "2026-12-13T16:33:25Z",
+   "channel": "Bundesliga",
+   "kick": "2026-12-13T14:30Z"
   }
  },
  "matchday": {
@@ -739,9 +767,6 @@
   "ChampionsLeague": null
  },
  "pending": [
-  "Internazionale v Torino",
-  "Arsenal v AFC Bournemouth",
-  "Brighton & Hove Albion v Everton",
   "Sunderland v Nottingham Forest",
   "FC Cologne v RB Leipzig",
   "SC Paderborn 07 v SV Elversberg",
