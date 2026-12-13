@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T10:59:28+00:00",
+ "updated": "2026-12-13T13:40:42+00:00",
  "items": {
   "401878749": {
    "title": "Tottenham Hotspur v. Fulham | PREMIER LEAGUE HIGHLIGHTS | 12/3/2026",
@@ -679,6 +679,13 @@
    "published": "2026-12-13T09:41:07Z",
    "channel": "beIN SPORTS USA",
    "kick": "2026-12-12T19:45Z"
+  },
+  "401888222": {
+   "title": "Kocaelispor - Gençlerbirliği - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+   "url": "https://www.youtube.com/watch?v=eKVgc_zrBeA",
+   "published": "2026-12-13T12:49:21Z",
+   "channel": "beIN SPORTS Türkiye",
+   "kick": "2026-12-13T10:30Z"
   }
  },
  "matchday": {
@@ -704,6 +711,7 @@
   "ChampionsLeague": null
  },
  "pending": [
+  "Lazio v AS Roma",
   "FC Cologne v RB Leipzig",
   "SC Paderborn 07 v SV Elversberg",
   "VfB Stuttgart v 1. FC Union Berlin",
