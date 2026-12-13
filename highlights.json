@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-13T19:31:55+00:00",
+ "updated": "2026-12-13T20:37:34+00:00",
  "items": {
-  "401878749": {
-   "title": "Tottenham Hotspur v. Fulham | PREMIER LEAGUE HIGHLIGHTS | 12/3/2026",
-   "url": "https://www.youtube.com/watch?v=V-Ebkhzh2n8",
-   "published": "2026-12-03T22:48:17Z",
-   "channel": "NBC Sports",
-   "kick": "2026-12-03T20:00Z"
-  },
   "401888231": {
    "title": "Galatasaray - Çaykur Rizespor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
    "url": "https://www.youtube.com/watch?v=ZZnY_snvE_A",
@@ -798,6 +791,13 @@
    "published": "2026-12-13T18:27:59Z",
    "channel": "beIN SPORTS Türkiye",
    "kick": "2026-12-13T16:00Z"
+  },
+  "401882768": {
+   "title": "Real Sociedad vs. Getafe | LALIGA Highlights | ESPN FC",
+   "url": "https://www.youtube.com/watch?v=ZXSRobnR9Dc",
+   "published": "2026-12-13T19:41:53Z",
+   "channel": "ESPN FC",
+   "kick": "2026-12-13T17:30Z"
   }
  },
  "matchday": {
@@ -823,7 +823,7 @@
   "ChampionsLeague": null
  },
  "pending": [
-  "Real Sociedad v Getafe",
+  "Werder Bremen v Bayer Leverkusen",
   "FC Cologne v RB Leipzig",
   "SC Paderborn 07 v SV Elversberg",
   "VfB Stuttgart v 1. FC Union Berlin",
