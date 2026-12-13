@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:08:58+00:00",
+ "updated": "2026-12-13T18:12:28+00:00",
  "items": {
   "401878749": {
    "title": "Tottenham Hotspur v. Fulham | PREMIER LEAGUE HIGHLIGHTS | 12/3/2026",
@@ -742,6 +742,27 @@
    "published": "2026-12-13T16:33:25Z",
    "channel": "Bundesliga",
    "kick": "2026-12-13T14:30Z"
+  },
+  "401878741": {
+   "title": "Sunderland v. Nottingham Forest | PREMIER LEAGUE HIGHLIGHTS | 12/13/2026",
+   "url": "https://www.youtube.com/watch?v=crL0JJkumKQ",
+   "published": "2026-12-13T18:02:32Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-13T14:00Z"
+  },
+  "401882774": {
+   "title": "Deportivo vs. Athletic Club | LALIGA Highlights | ESPN FC",
+   "url": "https://www.youtube.com/watch?v=WucKr6Sfna8",
+   "published": "2026-12-13T17:32:49Z",
+   "channel": "ESPN FC",
+   "kick": "2026-12-13T15:15Z"
+  },
+  "401876372": {
+   "title": "Lorient vs Lille | HIGHLIGHTS Ligue 1 | 12/13/2026 | beIN SPORTS USA",
+   "url": "https://www.youtube.com/watch?v=v102P40OmzY",
+   "published": "2026-12-13T17:35:38Z",
+   "channel": "beIN SPORTS USA",
+   "kick": "2026-12-13T14:00Z"
   }
  },
  "matchday": {
@@ -767,12 +788,11 @@
   "ChampionsLeague": null
  },
  "pending": [
-  "Sunderland v Nottingham Forest",
   "FC Cologne v RB Leipzig",
   "SC Paderborn 07 v SV Elversberg",
   "VfB Stuttgart v 1. FC Union Berlin",
   "Hamburg SV v Schalke 04",
-  "Lorient v Lille",
+  "Fenerbahce v Trabzonspor",
   "Erzurum BB v Kasimpasa"
  ]
 }
