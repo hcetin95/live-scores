@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:53:13+00:00",
+ "updated": "2026-12-13T15:59:15+00:00",
  "items": {
   "401878749": {
    "title": "Tottenham Hotspur v. Fulham | PREMIER LEAGUE HIGHLIGHTS | 12/3/2026",
@@ -686,6 +686,34 @@
    "published": "2026-12-13T12:49:21Z",
    "channel": "beIN SPORTS Türkiye",
    "kick": "2026-12-13T10:30Z"
+  },
+  "401875007": {
+   "title": "Lazio vs. Roma: Extended Highlights | Serie A | CBS Sports Golazo",
+   "url": "https://www.youtube.com/watch?v=S3HtGnQYxgY",
+   "published": "2026-12-13T15:45:33Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-12-13T11:30Z"
+  },
+  "401882776": {
+   "title": "Atletico Madrid vs. Valencia | LALIGA Highlights | ESPN FC",
+   "url": "https://www.youtube.com/watch?v=ULbO-9uLTy0",
+   "published": "2026-12-13T15:27:56Z",
+   "channel": "ESPN FC",
+   "kick": "2026-12-13T13:00Z"
+  },
+  "401888225": {
+   "title": "Çaykur Rizespor - Başakşehir - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+   "url": "https://www.youtube.com/watch?v=92j538D8SHs",
+   "published": "2026-12-13T15:30:57Z",
+   "channel": "beIN SPORTS Türkiye",
+   "kick": "2026-12-13T13:00Z"
+  },
+  "401888224": {
+   "title": "Göztepe - Konyaspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+   "url": "https://www.youtube.com/watch?v=I-4C0IzIMtI",
+   "published": "2026-12-13T15:28:27Z",
+   "channel": "beIN SPORTS Türkiye",
+   "kick": "2026-12-13T13:00Z"
   }
  },
  "matchday": {
@@ -711,12 +739,15 @@
   "ChampionsLeague": null
  },
  "pending": [
-  "Lazio v AS Roma",
+  "Internazionale v Torino",
+  "Arsenal v AFC Bournemouth",
+  "Brighton & Hove Albion v Everton",
+  "Sunderland v Nottingham Forest",
   "FC Cologne v RB Leipzig",
   "SC Paderborn 07 v SV Elversberg",
   "VfB Stuttgart v 1. FC Union Berlin",
   "Hamburg SV v Schalke 04",
-  "Caykur Rizespor v Istanbul Basaksehir",
+  "Lorient v Lille",
   "Erzurum BB v Kasimpasa"
  ]
 }
