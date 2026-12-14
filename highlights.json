@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:55:11+00:00",
+ "updated": "2026-12-14T09:56:47+00:00",
  "items": {
   "401888231": {
    "title": "Galatasaray - Çaykur Rizespor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
@@ -840,6 +840,13 @@
    "published": "2026-12-13T23:00:34Z",
    "channel": "Bundesliga",
    "kick": "2026-12-12T14:30Z"
+  },
+  "401884708": {
+   "title": "Crucial Win Against 10 Men! | VFB STUTTGART - UNION BERLIN | Highlights | Matchday 13 – Bundesliga",
+   "url": "https://www.youtube.com/watch?v=DdXBz6ev0Jo",
+   "published": "2026-12-13T23:00:19Z",
+   "channel": "Bundesliga",
+   "kick": "2026-12-12T14:30Z"
   }
  },
  "matchday": {
@@ -866,7 +873,6 @@
  },
  "pending": [
   "FC Cologne v RB Leipzig",
-  "VfB Stuttgart v 1. FC Union Berlin",
   "Hamburg SV v Schalke 04",
   "Erzurum BB v Kasimpasa"
  ]
