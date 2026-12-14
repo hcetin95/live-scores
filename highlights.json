@@ -1,34 +1,6 @@
 {
- "updated": "2026-12-14T19:00:42+00:00",
+ "updated": "2026-12-14T20:36:52+00:00",
  "items": {
-  "401874984": {
-   "title": "Bologna vs. Roma: Extended Highlights | Serie A | CBS Sports Golazo",
-   "url": "https://www.youtube.com/watch?v=I-I_KmOn37g",
-   "published": "2026-12-04T22:10:54Z",
-   "channel": "CBS Sports Golazo",
-   "kick": "2026-12-04T19:45Z"
-  },
-  "401882786": {
-   "title": "LATE GAME DRAMA 👀 Alaves vs. Espanyol | LALIGA Highlights | ESPN FC",
-   "url": "https://www.youtube.com/watch?v=0LvHfK5PV3U",
-   "published": "2026-12-04T22:27:05Z",
-   "channel": "ESPN FC",
-   "kick": "2026-12-04T20:00Z"
-  },
-  "401884718": {
-   "title": "Goalie Saves The Day! | FC BAYERN - SC PADERBORN | Highlights | Matchday 12 – Bundesliga 2026/27",
-   "url": "https://www.youtube.com/watch?v=rW5-5y7SI6w",
-   "published": "2026-12-04T21:42:35Z",
-   "channel": "Bundesliga",
-   "kick": "2026-12-04T19:30Z"
-  },
-  "401876378": {
-   "title": "Toulouse vs Paris Saint-Germain | EXTENDED HIGHLIGHTS | Ligue 1 | 12/04/2026 | beIN SPORTS USA",
-   "url": "https://www.youtube.com/watch?v=WvTL2sKo1U4",
-   "published": "2026-12-04T22:25:04Z",
-   "channel": "beIN SPORTS USA",
-   "kick": "2026-12-04T19:45Z"
-  },
   "401888232": {
    "title": "Konyaspor - Gaziantep FK - Highlights/Özet | Trendyol Süper Lig - 2026/27",
    "url": "https://www.youtube.com/watch?v=C-exYOdT6uQ",
@@ -840,6 +812,20 @@
    "published": "2026-12-13T23:00:19Z",
    "channel": "Bundesliga",
    "kick": "2026-12-12T14:30Z"
+  },
+  "401875032": {
+   "title": "Atalanta vs. Genoa: Extended Highlights | Serie A | CBS Sports Golazo",
+   "url": "https://www.youtube.com/watch?v=xKKGvauXFj4",
+   "published": "2026-12-14T19:50:57Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-12-14T17:30Z"
+  },
+  "401888228": {
+   "title": "Gaziantep FK - Beşiktaş - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+   "url": "https://www.youtube.com/watch?v=D9MQGFe8syA",
+   "published": "2026-12-14T19:20:40Z",
+   "channel": "beIN SPORTS Türkiye",
+   "kick": "2026-12-14T17:00Z"
   }
  },
  "matchday": {
@@ -867,7 +853,6 @@
  "pending": [
   "FC Cologne v RB Leipzig",
   "Hamburg SV v Schalke 04",
-  "Gaziantep FK v Besiktas",
   "Erzurum BB v Kasimpasa"
  ]
 }
