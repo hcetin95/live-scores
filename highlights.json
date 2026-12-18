@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:27:43+00:00",
+ "updated": "2026-12-18T23:03:08+00:00",
  "items": {
   "401915282": {
    "title": "Slovan Bratislava vs. Shakhtar Donetsk: Extended Highlights | UCL League Phase MD 6 | CBS Sports",
@@ -469,6 +469,13 @@
    "published": "2026-12-18T22:14:18Z",
    "channel": "CBS Sports Golazo",
    "kick": "2026-12-18T19:45Z"
+  },
+  "401884700": {
+   "title": "Bayern Are BACK On Track! | FC BAYERN - WERDER BREMEN | Highlights | Matchday 14 – Bundesliga",
+   "url": "https://www.youtube.com/watch?v=AQIZOXaqyMU",
+   "published": "2026-12-18T22:39:05Z",
+   "channel": "Bundesliga",
+   "kick": "2026-12-18T19:30Z"
   }
  },
  "matchday": {
@@ -493,7 +500,5 @@
   "UEFA": "UCyGa1YEx9ST66rYrJTGIKOw",
   "ChampionsLeague": null
  },
- "pending": [
-  "Bayern Munich v Werder Bremen"
- ]
+ "pending": []
 }
