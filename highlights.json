@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:05:40+00:00",
+ "updated": "2026-12-19T13:49:36+00:00",
  "items": {
   "401915282": {
    "title": "Slovan Bratislava vs. Shakhtar Donetsk: Extended Highlights | UCL League Phase MD 6 | CBS Sports",
@@ -476,6 +476,13 @@
    "published": "2026-12-18T22:39:05Z",
    "channel": "Bundesliga",
    "kick": "2026-12-18T19:30Z"
+  },
+  "401888217": {
+   "title": "Konyaspor - Eyüpspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+   "url": "https://www.youtube.com/watch?v=fnX7sKLCRq8",
+   "published": "2026-12-19T13:36:35Z",
+   "channel": "beIN SPORTS Türkiye",
+   "kick": "2026-12-19T10:30Z"
   }
  },
  "matchday": {
@@ -500,7 +507,5 @@
   "UEFA": "UCyGa1YEx9ST66rYrJTGIKOw",
   "ChampionsLeague": null
  },
- "pending": [
-  "Konyaspor v Eyupspor"
- ]
+ "pending": []
 }
