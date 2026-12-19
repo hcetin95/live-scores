@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:21:03+00:00",
+ "updated": "2026-12-19T19:57:28+00:00",
  "items": {
   "401915367": {
    "title": "Arsenal vs. Real Madrid: Extended Highlights | UCL League Phase MD 6 | CBS Sports",
@@ -532,6 +532,20 @@
    "published": "2026-12-19T18:52:16Z",
    "channel": "NBC Sports",
    "kick": "2026-12-19T15:00Z"
+  },
+  "401882760": {
+   "title": "RED CARD DRAMA ESCALATES 😱 Villarreal vs. Osasuna | LALIGA Highlights | ESPN FC",
+   "url": "https://www.youtube.com/watch?v=tWQPKxA0WVw",
+   "published": "2026-12-19T19:48:15Z",
+   "channel": "ESPN FC",
+   "kick": "2026-12-19T17:30Z"
+  },
+  "401884699": {
+   "title": "Nkunku stars as Leipzig knock Dortmund off top spot! | RB LEIPZIG - BORUSSIA DORTMUND | Highlights",
+   "url": "https://www.youtube.com/watch?v=x-60PtVXA_U",
+   "published": "2026-12-19T19:39:50Z",
+   "channel": "Bundesliga",
+   "kick": "2026-12-19T17:30Z"
   }
  },
  "matchday": {
@@ -557,6 +571,7 @@
   "ChampionsLeague": null
  },
  "pending": [
+  "Liverpool v Tottenham Hotspur",
   "FC Augsburg v SC Paderborn 07",
   "Mainz v FC Cologne",
   "SV Elversberg v Hamburg SV",
