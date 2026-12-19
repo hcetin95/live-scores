@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:55:26+00:00",
+ "updated": "2026-12-19T18:30:39+00:00",
  "items": {
   "401915367": {
    "title": "Arsenal vs. Real Madrid: Extended Highlights | UCL League Phase MD 6 | CBS Sports",
@@ -511,6 +511,13 @@
    "published": "2026-12-19T17:33:59Z",
    "channel": "ESPN FC",
    "kick": "2026-12-19T15:15Z"
+  },
+  "401888216": {
+   "title": "Galatasaray - Alanyaspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+   "url": "https://www.youtube.com/watch?v=KbyMvUs7F-k",
+   "published": "2026-12-19T18:11:44Z",
+   "channel": "beIN SPORTS Türkiye",
+   "kick": "2026-12-19T16:00Z"
   }
  },
  "matchday": {
@@ -541,7 +548,6 @@
   "FC Augsburg v SC Paderborn 07",
   "Mainz v FC Cologne",
   "SV Elversberg v Hamburg SV",
-  "Istanbul Basaksehir v Erzurum BB",
-  "Galatasaray v Alanyaspor"
+  "Istanbul Basaksehir v Erzurum BB"
  ]
 }
