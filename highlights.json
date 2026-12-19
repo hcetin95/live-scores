@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:59:41+00:00",
+ "updated": "2026-12-19T15:33:43+00:00",
  "items": {
   "401915282": {
    "title": "Slovan Bratislava vs. Shakhtar Donetsk: Extended Highlights | UCL League Phase MD 6 | CBS Sports",
@@ -483,6 +483,20 @@
    "published": "2026-12-19T13:36:35Z",
    "channel": "beIN SPORTS Türkiye",
    "kick": "2026-12-19T10:30Z"
+  },
+  "401879203": {
+   "title": "Brentford v. Newcastle United | PREMIER LEAGUE HIGHLIGHTS | 12/19/2026",
+   "url": "https://www.youtube.com/watch?v=k0rFNOzqhYM",
+   "published": "2026-12-19T15:12:49Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-19T12:30Z"
+  },
+  "401882758": {
+   "title": "Sevilla vs. Racing Santander | LALIGA Highlights | ESPN FC",
+   "url": "https://www.youtube.com/watch?v=0eZWGEfK-94",
+   "published": "2026-12-19T15:14:23Z",
+   "channel": "ESPN FC",
+   "kick": "2026-12-19T13:00Z"
   }
  },
  "matchday": {
@@ -508,8 +522,6 @@
   "ChampionsLeague": null
  },
  "pending": [
-  "Brentford v Newcastle United",
-  "Sevilla v Racing Santander",
   "Istanbul Basaksehir v Erzurum BB"
  ]
 }
