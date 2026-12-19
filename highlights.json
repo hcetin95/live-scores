@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:30:39+00:00",
+ "updated": "2026-12-19T19:21:03+00:00",
  "items": {
   "401915367": {
    "title": "Arsenal vs. Real Madrid: Extended Highlights | UCL League Phase MD 6 | CBS Sports",
@@ -42,13 +42,6 @@
    "published": "2026-12-09T22:20:34Z",
    "channel": "CBS Sports Golazo",
    "kick": "2026-12-09T20:00Z"
-  },
-  "401882849": {
-   "title": "RAYO VALLECANO 0 - 5 ATHLETIC CLUB | RESUMEN LALIGA EA SPORTS",
-   "url": "https://www.youtube.com/watch?v=Nr88QY81XCA",
-   "published": "2026-12-09T22:18:07Z",
-   "channel": "LALIGA EA SPORTS",
-   "kick": "2026-12-09T19:00Z"
   },
   "401888364": {
    "title": "Çorum FK - Amed SF - Highlights/Özet | Trendyol Süper Lig - 2026/27",
@@ -518,6 +511,27 @@
    "published": "2026-12-19T18:11:44Z",
    "channel": "beIN SPORTS Türkiye",
    "kick": "2026-12-19T16:00Z"
+  },
+  "401875044": {
+   "title": "Milan vs. Como: Extended Highlights | Serie A | CBS Sports Golazo",
+   "url": "https://www.youtube.com/watch?v=OfxGQEaQDvc",
+   "published": "2026-12-19T19:16:21Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-12-19T17:00Z"
+  },
+  "401878740": {
+   "title": "Bournemouth v. Coventry City | PREMIER LEAGUE HIGHLIGHTS | 12/19/2026",
+   "url": "https://www.youtube.com/watch?v=ubp8tj_h2hM",
+   "published": "2026-12-19T18:42:41Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-19T15:00Z"
+  },
+  "401879199": {
+   "title": "Manchester City v. Hull City | PREMIER LEAGUE HIGHLIGHTS | 12/19/2026",
+   "url": "https://www.youtube.com/watch?v=snD7BXMRfrc",
+   "published": "2026-12-19T18:52:16Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-19T15:00Z"
   }
  },
  "matchday": {
@@ -543,8 +557,6 @@
   "ChampionsLeague": null
  },
  "pending": [
-  "AFC Bournemouth v Coventry City",
-  "Manchester City v Hull City",
   "FC Augsburg v SC Paderborn 07",
   "Mainz v FC Cologne",
   "SV Elversberg v Hamburg SV",
