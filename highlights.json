@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:45:36+00:00",
+ "updated": "2026-12-19T22:24:53+00:00",
  "items": {
   "401888364": {
    "title": "Çorum FK - Amed SF - Highlights/Özet | Trendyol Süper Lig - 2026/27",
@@ -511,6 +511,20 @@
    "published": "2026-12-19T20:38:54Z",
    "channel": "NBC Sports",
    "kick": "2026-12-19T17:30Z"
+  },
+  "401874813": {
+   "title": "Roma vs. Juventus: Extended Highlights | Serie A | CBS Sports Golazo",
+   "url": "https://www.youtube.com/watch?v=K7w-bb9pyCM",
+   "published": "2026-12-19T21:54:39Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-12-19T19:45Z"
+  },
+  "401882762": {
+   "title": "Barcelona vs. Real Sociedad | LALIGA Highlights | ESPN FC",
+   "url": "https://www.youtube.com/watch?v=kCG9YoFScO0",
+   "published": "2026-12-19T22:18:59Z",
+   "channel": "ESPN FC",
+   "kick": "2026-12-19T20:00Z"
   }
  },
  "matchday": {
@@ -536,7 +550,6 @@
   "ChampionsLeague": null
  },
  "pending": [
-  "AS Roma v Juventus",
   "FC Augsburg v SC Paderborn 07",
   "Mainz v FC Cologne",
   "SV Elversberg v Hamburg SV",
