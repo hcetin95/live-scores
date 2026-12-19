@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:14:32+00:00",
+ "updated": "2026-12-19T16:55:04+00:00",
  "items": {
   "401915282": {
    "title": "Slovan Bratislava vs. Shakhtar Donetsk: Extended Highlights | UCL League Phase MD 6 | CBS Sports",
@@ -497,6 +497,20 @@
    "published": "2026-12-19T15:14:23Z",
    "channel": "ESPN FC",
    "kick": "2026-12-19T13:00Z"
+  },
+  "401874973": {
+   "title": "Sassuolo vs. Parma: Extended Highlights | Serie A | CBS Sports Golazo",
+   "url": "https://www.youtube.com/watch?v=Fbc0YnAH5ag",
+   "published": "2026-12-19T16:15:36Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-12-19T14:00Z"
+  },
+  "401884698": {
+   "title": "Leverkusen Run Riot! | BAYER 04 LEVERKUSEN - EINTRACHT FRANKFURT | Highlights | MD 14 – Bundesliga",
+   "url": "https://www.youtube.com/watch?v=qqgTYCGf1Hk",
+   "published": "2026-12-19T16:44:11Z",
+   "channel": "Bundesliga",
+   "kick": "2026-12-19T14:30Z"
   }
  },
  "matchday": {
@@ -522,7 +536,10 @@
   "ChampionsLeague": null
  },
  "pending": [
-  "Sassuolo v Parma",
+  "AFC Bournemouth v Coventry City",
+  "FC Augsburg v SC Paderborn 07",
+  "Mainz v FC Cologne",
+  "SV Elversberg v Hamburg SV",
   "Istanbul Basaksehir v Erzurum BB"
  ]
 }
