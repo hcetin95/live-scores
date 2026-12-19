@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-19T17:24:25+00:00",
+ "updated": "2026-12-19T17:55:26+00:00",
  "items": {
-  "401915282": {
-   "title": "Slovan Bratislava vs. Shakhtar Donetsk: Extended Highlights | UCL League Phase MD 6 | CBS Sports",
-   "url": "https://www.youtube.com/watch?v=CiioEkyUEvU",
-   "published": "2026-12-09T19:54:44Z",
-   "channel": "CBS Sports Golazo",
-   "kick": "2026-12-09T17:45Z"
-  },
-  "401915283": {
-   "title": "Real Betis vs. Como: Extended Highlights | UCL League Phase MD 6 | CBS Sports",
-   "url": "https://www.youtube.com/watch?v=OPlag2bZqCU",
-   "published": "2026-12-09T20:37:58Z",
-   "channel": "CBS Sports Golazo",
-   "kick": "2026-12-09T17:45Z"
-  },
   "401915367": {
    "title": "Arsenal vs. Real Madrid: Extended Highlights | UCL League Phase MD 6 | CBS Sports",
    "url": "https://www.youtube.com/watch?v=Gf1AXEbhacc",
@@ -511,6 +497,20 @@
    "published": "2026-12-19T16:44:11Z",
    "channel": "Bundesliga",
    "kick": "2026-12-19T14:30Z"
+  },
+  "401879201": {
+   "title": "Leeds United v. Fulham | PREMIER LEAGUE HIGHLIGHTS | 12/19/2026",
+   "url": "https://www.youtube.com/watch?v=7HMnRcndZrs",
+   "published": "2026-12-19T17:51:34Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-19T15:00Z"
+  },
+  "401882757": {
+   "title": "Valencia vs. Espanyol | LALIGA Highlights | ESPN FC",
+   "url": "https://www.youtube.com/watch?v=rYph70pg6T8",
+   "published": "2026-12-19T17:33:59Z",
+   "channel": "ESPN FC",
+   "kick": "2026-12-19T15:15Z"
   }
  },
  "matchday": {
@@ -537,12 +537,11 @@
  },
  "pending": [
   "AFC Bournemouth v Coventry City",
-  "Leeds United v Fulham",
   "Manchester City v Hull City",
-  "Valencia v Espanyol",
   "FC Augsburg v SC Paderborn 07",
   "Mainz v FC Cologne",
   "SV Elversberg v Hamburg SV",
-  "Istanbul Basaksehir v Erzurum BB"
+  "Istanbul Basaksehir v Erzurum BB",
+  "Galatasaray v Alanyaspor"
  ]
 }
