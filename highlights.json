@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:30:33+00:00",
+ "updated": "2026-12-19T21:11:59+00:00",
  "items": {
   "401888364": {
    "title": "Çorum FK - Amed SF - Highlights/Özet | Trendyol Süper Lig - 2026/27",
@@ -504,6 +504,13 @@
    "published": "2026-12-19T19:39:50Z",
    "channel": "Bundesliga",
    "kick": "2026-12-19T17:30Z"
+  },
+  "401879200": {
+   "title": "Liverpool v. Tottenham Hotspur | PREMIER LEAGUE HIGHLIGHTS | 12/19/2026",
+   "url": "https://www.youtube.com/watch?v=2Sj_JEAU5rg",
+   "published": "2026-12-19T20:38:54Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-19T17:30Z"
   }
  },
  "matchday": {
@@ -529,7 +536,6 @@
   "ChampionsLeague": null
  },
  "pending": [
-  "Liverpool v Tottenham Hotspur",
   "FC Augsburg v SC Paderborn 07",
   "Mainz v FC Cologne",
   "SV Elversberg v Hamburg SV",
