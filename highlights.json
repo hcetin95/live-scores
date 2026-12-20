@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:33:42+00:00",
+ "updated": "2026-12-20T16:35:22+00:00",
  "items": {
   "401888364": {
    "title": "Çorum FK - Amed SF - Highlights/Özet | Trendyol Süper Lig - 2026/27",
@@ -553,6 +553,27 @@
    "published": "2026-12-20T15:20:59Z",
    "channel": "beIN SPORTS Türkiye",
    "kick": "2026-12-20T13:00Z"
+  },
+  "401874785": {
+   "title": "Torino vs. Cagliari: Extended Highlights | Serie A | CBS Sports Golazo",
+   "url": "https://www.youtube.com/watch?v=5ggr-Ugc3Ew",
+   "published": "2026-12-20T16:30:59Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-12-20T14:00Z"
+  },
+  "401875118": {
+   "title": "Venezia vs. Monza: Extended Highlights | Serie A | CBS Sports Golazo",
+   "url": "https://www.youtube.com/watch?v=92JxyBgp1dc",
+   "published": "2026-12-20T16:25:04Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-12-20T14:00Z"
+  },
+  "401884697": {
+   "title": "LAST-MINUTE DERBY-DRAMA! | SC FREIBURG - VFB STUTTGART | Highlights | Matchday 14 – Bundesliga",
+   "url": "https://www.youtube.com/watch?v=T-6DUjyVg3A",
+   "published": "2026-12-20T16:32:50Z",
+   "channel": "Bundesliga",
+   "kick": "2026-12-20T14:30Z"
   }
  },
  "matchday": {
@@ -578,6 +599,9 @@
   "ChampionsLeague": null
  },
  "pending": [
+  "Brighton & Hove Albion v Ipswich Town",
+  "Nottingham Forest v Everton",
+  "Sunderland v Crystal Palace",
   "FC Augsburg v SC Paderborn 07",
   "Mainz v FC Cologne",
   "SV Elversberg v Hamburg SV",
