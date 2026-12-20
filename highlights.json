@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:24:01+00:00",
+ "updated": "2026-12-20T23:11:30+00:00",
  "items": {
   "401888364": {
    "title": "Çorum FK - Amed SF - Highlights/Özet | Trendyol Süper Lig - 2026/27",
@@ -665,6 +665,13 @@
    "published": "2026-12-20T22:06:25Z",
    "channel": "LALIGA EA SPORTS",
    "kick": "2026-12-20T20:00Z"
+  },
+  "401884696": {
+   "title": "Wild 5-Goal Battle! | FC AUGSBURG - SC PADERBORN | Highlights | Matchday 14 – Bundesliga 2026/27",
+   "url": "https://www.youtube.com/watch?v=Vqofn9vylBY",
+   "published": "2026-12-20T23:00:18Z",
+   "channel": "Bundesliga",
+   "kick": "2026-12-19T14:30Z"
   }
  },
  "matchday": {
@@ -690,7 +697,6 @@
   "ChampionsLeague": null
  },
  "pending": [
-  "FC Augsburg v SC Paderborn 07",
   "Mainz v FC Cologne",
   "SV Elversberg v Hamburg SV",
   "Istanbul Basaksehir v Erzurum BB"
