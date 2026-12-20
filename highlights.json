@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:35:22+00:00",
+ "updated": "2026-12-20T17:35:04+00:00",
  "items": {
   "401888364": {
    "title": "Çorum FK - Amed SF - Highlights/Özet | Trendyol Süper Lig - 2026/27",
@@ -574,6 +574,34 @@
    "published": "2026-12-20T16:32:50Z",
    "channel": "Bundesliga",
    "kick": "2026-12-20T14:30Z"
+  },
+  "401878739": {
+   "title": "Brighton v. Ipswich Town | PREMIER LEAGUE HIGHLIGHTS | 12/20/2026",
+   "url": "https://www.youtube.com/watch?v=j4EUunwYk78",
+   "published": "2026-12-20T17:01:16Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-20T14:00Z"
+  },
+  "401879198": {
+   "title": "Nottingham Forest v. Everton | PREMIER LEAGUE HIGHLIGHTS | 12/20/2026",
+   "url": "https://www.youtube.com/watch?v=JWveUeYKs80",
+   "published": "2026-12-20T16:41:41Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-20T14:00Z"
+  },
+  "401878738": {
+   "title": "Sunderland v. Crystal Palace | PREMIER LEAGUE HIGHLIGHTS | 12/20/2026",
+   "url": "https://www.youtube.com/watch?v=NUIVhjPw9PQ",
+   "published": "2026-12-20T16:49:48Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-20T14:00Z"
+  },
+  "401882764": {
+   "title": "Celta Vigo vs. Atletico Madrid | LALIGA Highlights | ESPN FC",
+   "url": "https://www.youtube.com/watch?v=q5pZqTmzz2A",
+   "published": "2026-12-20T17:24:28Z",
+   "channel": "ESPN FC",
+   "kick": "2026-12-20T15:15Z"
   }
  },
  "matchday": {
@@ -599,9 +627,6 @@
   "ChampionsLeague": null
  },
  "pending": [
-  "Brighton & Hove Albion v Ipswich Town",
-  "Nottingham Forest v Everton",
-  "Sunderland v Crystal Palace",
   "FC Augsburg v SC Paderborn 07",
   "Mainz v FC Cologne",
   "SV Elversberg v Hamburg SV",
