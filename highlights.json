@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:26:31+00:00",
+ "updated": "2026-12-20T19:16:07+00:00",
  "items": {
   "401888364": {
    "title": "Çorum FK - Amed SF - Highlights/Özet | Trendyol Süper Lig - 2026/27",
@@ -609,6 +609,20 @@
    "published": "2026-12-20T18:17:51Z",
    "channel": "beIN SPORTS Türkiye",
    "kick": "2026-12-20T16:00Z"
+  },
+  "401879204": {
+   "title": "Arsenal v. Manchester United | PREMIER LEAGUE HIGHLIGHTS | 12/20/2026",
+   "url": "https://www.youtube.com/watch?v=PJHaO9_7s6s",
+   "published": "2026-12-20T19:10:10Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-20T16:30Z"
+  },
+  "401884694": {
+   "title": "DAGHIM Strikes Beautiful! | UNION BERLIN - HOFFENHEIM | Highlights | MD 14 – Bundesliga 2026/27",
+   "url": "https://www.youtube.com/watch?v=X64A8mBMd3M",
+   "published": "2026-12-20T18:32:21Z",
+   "channel": "Bundesliga",
+   "kick": "2026-12-20T16:30Z"
   }
  },
  "matchday": {
@@ -634,8 +648,7 @@
   "ChampionsLeague": null
  },
  "pending": [
-  "Arsenal v Manchester United",
-  "1. FC Union Berlin v TSG Hoffenheim",
+  "Genoa v Udinese",
   "FC Augsburg v SC Paderborn 07",
   "Mainz v FC Cologne",
   "SV Elversberg v Hamburg SV",
