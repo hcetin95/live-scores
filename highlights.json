@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T13:09:59+00:00",
+ "updated": "2026-12-20T14:00:21+00:00",
  "items": {
   "401888364": {
    "title": "Çorum FK - Amed SF - Highlights/Özet | Trendyol Süper Lig - 2026/27",
@@ -525,6 +525,13 @@
    "published": "2026-12-19T22:18:59Z",
    "channel": "ESPN FC",
    "kick": "2026-12-19T20:00Z"
+  },
+  "401888362": {
+   "title": "Gençlerbirliği - Çorum FK - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+   "url": "https://www.youtube.com/watch?v=dO9mf428Yuc",
+   "published": "2026-12-20T13:51:35Z",
+   "channel": "beIN SPORTS Türkiye",
+   "kick": "2026-12-20T10:30Z"
   }
  },
  "matchday": {
@@ -550,10 +557,10 @@
   "ChampionsLeague": null
  },
  "pending": [
+  "Fiorentina v Bologna",
   "FC Augsburg v SC Paderborn 07",
   "Mainz v FC Cologne",
   "SV Elversberg v Hamburg SV",
-  "Genclerbirligi v Çorum FK",
   "Istanbul Basaksehir v Erzurum BB"
  ]
 }
