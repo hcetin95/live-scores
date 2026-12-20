@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:56:59+00:00",
+ "updated": "2026-12-20T15:33:42+00:00",
  "items": {
   "401888364": {
    "title": "Çorum FK - Amed SF - Highlights/Özet | Trendyol Süper Lig - 2026/27",
@@ -539,6 +539,20 @@
    "published": "2026-12-20T14:27:50Z",
    "channel": "CBS Sports Golazo",
    "kick": "2026-12-20T11:30Z"
+  },
+  "401882759": {
+   "title": "RAYO VALLECANO 3 - 2 MÁLAGA CF | RESUMEN LALIGA EA SPORTS",
+   "url": "https://www.youtube.com/watch?v=L1D_s0Cr0Pw",
+   "published": "2026-12-20T15:13:09Z",
+   "channel": "LALIGA EA SPORTS",
+   "kick": "2026-12-20T13:00Z"
+  },
+  "401888214": {
+   "title": "Samsunspor - Gaziantep FK - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+   "url": "https://www.youtube.com/watch?v=XdwAm8WHItE",
+   "published": "2026-12-20T15:20:59Z",
+   "channel": "beIN SPORTS Türkiye",
+   "kick": "2026-12-20T13:00Z"
   }
  },
  "matchday": {
@@ -564,11 +578,9 @@
   "ChampionsLeague": null
  },
  "pending": [
-  "Rayo Vallecano v Málaga",
   "FC Augsburg v SC Paderborn 07",
   "Mainz v FC Cologne",
   "SV Elversberg v Hamburg SV",
-  "Samsunspor v Gaziantep FK",
   "Istanbul Basaksehir v Erzurum BB"
  ]
 }
