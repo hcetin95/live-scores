@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:35:04+00:00",
+ "updated": "2026-12-20T18:26:31+00:00",
  "items": {
   "401888364": {
    "title": "Çorum FK - Amed SF - Highlights/Özet | Trendyol Süper Lig - 2026/27",
@@ -602,6 +602,13 @@
    "published": "2026-12-20T17:24:28Z",
    "channel": "ESPN FC",
    "kick": "2026-12-20T15:15Z"
+  },
+  "401888215": {
+   "title": "Beşiktaş - Çaykur Rizespor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+   "url": "https://www.youtube.com/watch?v=Y5VB2-m8JZA",
+   "published": "2026-12-20T18:17:51Z",
+   "channel": "beIN SPORTS Türkiye",
+   "kick": "2026-12-20T16:00Z"
   }
  },
  "matchday": {
@@ -627,6 +634,8 @@
   "ChampionsLeague": null
  },
  "pending": [
+  "Arsenal v Manchester United",
+  "1. FC Union Berlin v TSG Hoffenheim",
   "FC Augsburg v SC Paderborn 07",
   "Mainz v FC Cologne",
   "SV Elversberg v Hamburg SV",
