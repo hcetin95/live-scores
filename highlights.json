@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:16:07+00:00",
+ "updated": "2026-12-20T19:59:50+00:00",
  "items": {
   "401888364": {
    "title": "Çorum FK - Amed SF - Highlights/Özet | Trendyol Süper Lig - 2026/27",
@@ -623,6 +623,27 @@
    "published": "2026-12-20T18:32:21Z",
    "channel": "Bundesliga",
    "kick": "2026-12-20T16:30Z"
+  },
+  "401875045": {
+   "title": "Genoa vs. Udinese: Extended Highlights | Serie A | CBS Sports Golazo",
+   "url": "https://www.youtube.com/watch?v=CA3SQ765hJs",
+   "published": "2026-12-20T19:22:32Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2026-12-20T17:00Z"
+  },
+  "401882766": {
+   "title": "Alaves vs. Elche | LALIGA Highlights | ESPN FC",
+   "url": "https://www.youtube.com/watch?v=KDijseOI3j8",
+   "published": "2026-12-20T19:42:40Z",
+   "channel": "ESPN FC",
+   "kick": "2026-12-20T17:30Z"
+  },
+  "401882761": {
+   "title": "GETAFE CF 1 - 0 LEVANTE UD | RESUMEN LALIGA EA SPORTS",
+   "url": "https://www.youtube.com/watch?v=kqgtiQ4Fnpk",
+   "published": "2026-12-20T19:47:58Z",
+   "channel": "LALIGA EA SPORTS",
+   "kick": "2026-12-20T17:30Z"
   }
  },
  "matchday": {
@@ -648,7 +669,6 @@
   "ChampionsLeague": null
  },
  "pending": [
-  "Genoa v Udinese",
   "FC Augsburg v SC Paderborn 07",
   "Mainz v FC Cologne",
   "SV Elversberg v Hamburg SV",
