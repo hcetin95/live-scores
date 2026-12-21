@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:13:24+00:00",
+ "updated": "2026-12-21T22:21:55+00:00",
  "items": {
   "401882771": {
    "title": "Levante vs. Alaves | LALIGA Highlights | ESPN FC",
@@ -651,6 +651,13 @@
    "published": "2026-12-21T19:13:55Z",
    "channel": "beIN SPORTS Türkiye",
    "kick": "2026-12-21T17:00Z"
+  },
+  "401882765": {
+   "title": "ATHLETIC CLUB 2 - 1 REAL BETIS | RESUMEN LALIGA EA SPORTS",
+   "url": "https://www.youtube.com/watch?v=4Xh2J4SzQk8",
+   "published": "2026-12-21T22:13:39Z",
+   "channel": "LALIGA EA SPORTS",
+   "kick": "2026-12-21T20:00Z"
   }
  },
  "matchday": {
@@ -676,6 +683,7 @@
   "ChampionsLeague": null
  },
  "pending": [
+  "Chelsea v Aston Villa",
   "Mainz v FC Cologne",
   "SV Elversberg v Hamburg SV",
   "Istanbul Basaksehir v Erzurum BB"
