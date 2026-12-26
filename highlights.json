@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:12:37+00:00",
+ "updated": "2026-12-26T19:35:52+00:00",
  "items": {
   "401875016": {
    "title": "Frosinone vs. Lazio: Extended Highlights | Serie A | CBS Sports Golazo",
@@ -322,6 +322,34 @@
    "published": "2026-12-26T15:12:44Z",
    "channel": "NBC Sports",
    "kick": "2026-12-26T12:30Z"
+  },
+  "401879197": {
+   "title": "Everton v. Sunderland | PREMIER LEAGUE HIGHLIGHTS | 12/26/2026",
+   "url": "https://www.youtube.com/watch?v=bcu4i8dzOjY",
+   "published": "2026-12-26T18:07:55Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-26T15:00Z"
+  },
+  "401878734": {
+   "title": "Fulham v. Brighton | PREMIER LEAGUE HIGHLIGHTS | 12/26/2026",
+   "url": "https://www.youtube.com/watch?v=MtQupzdDL14",
+   "published": "2026-12-26T17:47:04Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-26T15:00Z"
+  },
+  "401879196": {
+   "title": "Ipswich Town v. Brentford | PREMIER LEAGUE HIGHLIGHTS | 12/26/2026",
+   "url": "https://www.youtube.com/watch?v=uJqfxA4k99o",
+   "published": "2026-12-26T18:50:41Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-26T15:00Z"
+  },
+  "401878731": {
+   "title": "Tottenham Hotspur v. Bournemouth | PREMIER LEAGUE HIGHLIGHTS | 12/26/2026",
+   "url": "https://www.youtube.com/watch?v=pNW_Yo-Z4Bs",
+   "published": "2026-12-26T17:35:52Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-26T15:00Z"
   }
  },
  "matchday": {
@@ -346,5 +374,7 @@
   "UEFA": "UCyGa1YEx9ST66rYrJTGIKOw",
   "ChampionsLeague": null
  },
- "pending": []
+ "pending": [
+  "Hull City v Liverpool"
+ ]
 }
