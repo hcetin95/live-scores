@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:35:52+00:00",
+ "updated": "2026-12-26T23:02:18+00:00",
  "items": {
   "401875016": {
    "title": "Frosinone vs. Lazio: Extended Highlights | Serie A | CBS Sports Golazo",
@@ -350,6 +350,13 @@
    "published": "2026-12-26T17:35:52Z",
    "channel": "NBC Sports",
    "kick": "2026-12-26T15:00Z"
+  },
+  "401878733": {
+   "title": "Hull City v. Liverpool | PREMIER LEAGUE HIGHLIGHTS | 12/26/2026",
+   "url": "https://www.youtube.com/watch?v=zD6ZFma07hA",
+   "published": "2026-12-26T20:44:18Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-26T17:30Z"
   }
  },
  "matchday": {
@@ -375,6 +382,6 @@
   "ChampionsLeague": null
  },
  "pending": [
-  "Hull City v Liverpool"
+  "Newcastle United v Manchester City"
  ]
 }
