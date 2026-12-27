@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:31:23+00:00",
+ "updated": "2026-12-27T21:02:57+00:00",
  "items": {
   "401875016": {
    "title": "Frosinone vs. Lazio: Extended Highlights | Serie A | CBS Sports Golazo",
@@ -364,6 +364,20 @@
    "published": "2026-12-26T23:06:13Z",
    "channel": "NBC Sports",
    "kick": "2026-12-26T20:00Z"
+  },
+  "401878736": {
+   "title": "Coventry City v. Chelsea | PREMIER LEAGUE HIGHLIGHTS | 12/27/2026",
+   "url": "https://www.youtube.com/watch?v=GP4EvjjA_n0",
+   "published": "2026-12-27T17:45:59Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-27T14:00Z"
+  },
+  "401879195": {
+   "title": "Manchester United v. Nottingham Forest | PREMIER LEAGUE HIGHLIGHTS | 12/27/2026",
+   "url": "https://www.youtube.com/watch?v=ZDBKut-3tDk",
+   "published": "2026-12-27T19:27:02Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-27T16:30Z"
   }
  },
  "matchday": {
@@ -389,6 +403,6 @@
   "ChampionsLeague": null
  },
  "pending": [
-  "Coventry City v Chelsea"
+  "Crystal Palace v Arsenal"
  ]
 }
