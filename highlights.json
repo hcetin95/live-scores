@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:02:57+00:00",
+ "updated": "2026-12-28T01:07:41+00:00",
  "items": {
   "401875016": {
    "title": "Frosinone vs. Lazio: Extended Highlights | Serie A | CBS Sports Golazo",
@@ -378,6 +378,13 @@
    "published": "2026-12-27T19:27:02Z",
    "channel": "NBC Sports",
    "kick": "2026-12-27T16:30Z"
+  },
+  "401878735": {
+   "title": "Crystal Palace v. Arsenal | PREMIER LEAGUE HIGHLIGHTS | 12/27/2026",
+   "url": "https://www.youtube.com/watch?v=gyW141g9MkI",
+   "published": "2026-12-27T22:31:56Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-27T19:00Z"
   }
  },
  "matchday": {
@@ -402,7 +409,5 @@
   "UEFA": "UCyGa1YEx9ST66rYrJTGIKOw",
   "ChampionsLeague": null
  },
- "pending": [
-  "Crystal Palace v Arsenal"
- ]
+ "pending": []
 }
