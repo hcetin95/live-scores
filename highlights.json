@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-30T18:39:30+00:00",
+ "updated": "2026-12-31T00:05:17+00:00",
  "items": {
-  "401874777": {
-   "title": "Atalanta vs. Napoli: Extended Highlights | Serie A | CBS Sports Golazo",
-   "url": "https://www.youtube.com/watch?v=ZVlD-hMUD9Y",
-   "published": "2026-12-20T21:57:29Z",
-   "channel": "CBS Sports Golazo",
-   "kick": "2026-12-20T19:45Z"
-  },
-  "401882763": {
-   "title": "RC DEPORTIVO 0 - 3 REAL MADRID | RESUMEN LALIGA EA SPORTS",
-   "url": "https://www.youtube.com/watch?v=Y4707hCQ3as",
-   "published": "2026-12-20T22:06:25Z",
-   "channel": "LALIGA EA SPORTS",
-   "kick": "2026-12-20T20:00Z"
-  },
   "401888220": {
    "title": "Trabzonspor - Kocaelispor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
    "url": "https://www.youtube.com/watch?v=s349hb-q_Uc",
@@ -126,6 +112,55 @@
    "published": "2026-12-29T22:57:59Z",
    "channel": "NBC Sports",
    "kick": "2026-12-29T20:15Z"
+  },
+  "401878730": {
+   "title": "Coventry City v. Brentford | PREMIER LEAGUE HIGHLIGHTS | 12/30/2026",
+   "url": "https://www.youtube.com/watch?v=QoyvYDgBMDI",
+   "published": "2026-12-30T22:58:26Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-30T19:30Z"
+  },
+  "401879193": {
+   "title": "Crystal Palace v. Bournemouth | PREMIER LEAGUE HIGHLIGHTS | 12/30/2026",
+   "url": "https://www.youtube.com/watch?v=CQe-mOrOD_8",
+   "published": "2026-12-30T22:25:03Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-30T19:30Z"
+  },
+  "401879191": {
+   "title": "Fulham v. Arsenal | PREMIER LEAGUE HIGHLIGHTS | 12/30/2026",
+   "url": "https://www.youtube.com/watch?v=uayIccobeSM",
+   "published": "2026-12-30T22:04:52Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-30T19:30Z"
+  },
+  "401879188": {
+   "title": "Manchester United v. Sunderland | PREMIER LEAGUE HIGHLIGHTS | 12/30/2026",
+   "url": "https://www.youtube.com/watch?v=JDMA17lGSDk",
+   "published": "2026-12-30T22:16:09Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-30T19:30Z"
+  },
+  "401879187": {
+   "title": "Newcastle United v. Nottingham Forest | PREMIER LEAGUE HIGHLIGHTS | 12/30/2026",
+   "url": "https://www.youtube.com/watch?v=45yLdjmMyCI",
+   "published": "2026-12-30T22:56:46Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-30T19:30Z"
+  },
+  "401879194": {
+   "title": "Aston Villa v. Liverpool | PREMIER LEAGUE HIGHLIGHTS | 12/30/2026",
+   "url": "https://www.youtube.com/watch?v=9hzZOpj72Ug",
+   "published": "2026-12-30T23:24:12Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-30T20:15Z"
+  },
+  "401879189": {
+   "title": "Ipswich Town v. Chelsea | PREMIER LEAGUE HIGHLIGHTS | 12/30/2026",
+   "url": "https://www.youtube.com/watch?v=BdJW3mrj7e0",
+   "published": "2026-12-30T23:10:49Z",
+   "channel": "NBC Sports",
+   "kick": "2026-12-30T20:15Z"
   }
  },
  "matchday": {
