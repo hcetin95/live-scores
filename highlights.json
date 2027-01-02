@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:14:27+00:00",
+ "updated": "2027-01-02T17:17:20+00:00",
  "items": {
   "401878737": {
    "title": "Aston Villa v. Leeds United | PREMIER LEAGUE HIGHLIGHTS | 12/26/2026",
@@ -147,6 +147,41 @@
    "published": "2027-01-01T22:51:41Z",
    "channel": "NBC Sports",
    "kick": "2027-01-01T20:00Z"
+  },
+  "401875057": {
+   "title": "Cagliari vs. Genoa: Extended Highlights | Serie A | CBS Sports Golazo",
+   "url": "https://www.youtube.com/watch?v=q20bOhMAT9s",
+   "published": "2027-01-02T13:57:52Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2027-01-02T11:30Z"
+  },
+  "401875014": {
+   "title": "Fiorentina vs. Lazio: Extended Highlights | Serie A | CBS Sports Golazo",
+   "url": "https://www.youtube.com/watch?v=aFQcVZ5ENPE",
+   "published": "2027-01-02T16:16:11Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2027-01-02T14:00Z"
+  },
+  "401875042": {
+   "title": "Torino vs. Venezia: Extended Highlights | Serie A | CBS Sports Golazo",
+   "url": "https://www.youtube.com/watch?v=aqwlCTQpj9Q",
+   "published": "2027-01-02T16:25:41Z",
+   "channel": "CBS Sports Golazo",
+   "kick": "2027-01-02T14:00Z"
+  },
+  "401878728": {
+   "title": "Brighton v. Manchester United | PREMIER LEAGUE HIGHLIGHTS | 01/2/2027",
+   "url": "https://www.youtube.com/watch?v=jyICI5NvROk",
+   "published": "2027-01-02T15:20:45Z",
+   "channel": "NBC Sports",
+   "kick": "2027-01-02T12:30Z"
+  },
+  "401882750": {
+   "title": "Rayo Vallecano vs. Atletico Madrid | LALIGA Highlights | ESPN FC",
+   "url": "https://www.youtube.com/watch?v=yepEgthoRTk",
+   "published": "2027-01-02T15:17:00Z",
+   "channel": "ESPN FC",
+   "kick": "2027-01-02T13:00Z"
   }
  },
  "matchday": {
@@ -171,5 +206,12 @@
   "UEFA": "UCyGa1YEx9ST66rYrJTGIKOw",
   "ChampionsLeague": null
  },
- "pending": []
+ "pending": [
+  "Arsenal v Ipswich Town",
+  "Brentford v Crystal Palace",
+  "Liverpool v Coventry City",
+  "Nottingham Forest v Fulham",
+  "Sunderland v Hull City",
+  "Levante v Valencia"
+ ]
 }
